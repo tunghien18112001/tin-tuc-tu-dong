@@ -1,12 +1,21 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 29/11/2026 13:57 (gio Viet Nam)
+> Cap nhat lan cuoi: 30/11/2026 14:44 (gio Viet Nam)
 
 > Tong so bai: 30
 
 ---
 
-## 1. [Pensions and benefits services still down after 'cyber incident'](https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss)
+## 1. [Three questions facing Nvidia's Jensen Huang as he appears before Congress](https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-11-30 06:02
+
+> The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.
+
+---
+
+## 2. [Pensions and benefits services still down after 'cyber incident'](https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-11-28 16:01
@@ -15,7 +24,7 @@
 
 ---
 
-## 2. [OpenAI counter-sues Apple over alleged theft of trade secrets](https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss)
+## 3. [OpenAI counter-sues Apple over alleged theft of trade secrets](https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-11-28 11:35
@@ -24,7 +33,7 @@
 
 ---
 
-## 3. [How gamers are using AI and leaked files to clone Grand Theft Auto 6](https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss)
+## 4. [How gamers are using AI and leaked files to clone Grand Theft Auto 6](https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-11-28 01:30
@@ -33,7 +42,7 @@
 
 ---
 
-## 4. [Why is there a shortage of 'wizard' elevator mechanics?](https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss)
+## 5. [Why is there a shortage of 'wizard' elevator mechanics?](https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-11-27 00:02
@@ -42,7 +51,7 @@
 
 ---
 
-## 5. [Asia made a big AI bet on Nvidia. What happens now?](https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss)
+## 6. [Asia made a big AI bet on Nvidia. What happens now?](https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-11-26 23:08
@@ -51,7 +60,7 @@
 
 ---
 
-## 6. [Musk's plan to send a million SpaceX data satellites into space approved](https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss)
+## 7. [Musk's plan to send a million SpaceX data satellites into space approved](https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-11-26 09:27
@@ -60,7 +69,7 @@
 
 ---
 
-## 7. [Huawei found guilty of stealing US trade secrets but acquitted of racketeering](https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss)
+## 8. [Huawei found guilty of stealing US trade secrets but acquitted of racketeering](https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-11-25 10:52
@@ -69,7 +78,7 @@
 
 ---
 
-## 8. [EA adds AI-generated John Motson to FC 27 video game](https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss)
+## 9. [EA adds AI-generated John Motson to FC 27 video game](https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-11-25 10:11
@@ -78,7 +87,7 @@
 
 ---
 
-## 9. [Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang](https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss)
+## 10. [Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang](https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-11-25 10:03
@@ -87,191 +96,182 @@
 
 ---
 
-## 10. [US attorney general dodges questions about Nvidia investigation](https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss)
+## 11. [India’s Astrobase raises $75M to build SpaceX-style reusable rockets](https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/)
 
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-11-25 03:44
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-11-30 00:00
 
-> Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.
+> The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.
 
 ---
 
-## 11. [Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
+## 12. [From smart contact lenses to smart bandages, tech is getting closer to the human body](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-11-28 22:28
+- **Thoi gian dang:** 2026-11-29 21:54
+
+> Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.
+
+---
+
+## 13. [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-11-29 21:29
+
+> A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.
+
+---
+
+## 14. [Is the newsletter business slowing down?](https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-11-29 20:20
+
+> Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.
+
+---
+
+## 15. [SpaceX denies that Starlink was used by Iranian military against U.S.](https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-11-29 19:46
 
 > Sounds like SpaceX CEO Elon Musk was not happy when he found out.
 
 ---
 
-## 12. [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+## 16. [Trump-backed crypto token takes another dive](https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-11-28 20:45
+- **Thoi gian dang:** 2026-11-29 18:38
 
-> Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.
+> The WLFI token has fallen more than 90% from its all-time high.
 
 ---
 
-## 13. [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
+## 17. [QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe](https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-11-28 17:46
+- **Thoi gian dang:** 2026-11-29 18:00
 
-> After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.
+> At over $300, the QuietOn are a pricey purchase.
 
 ---
 
-## 14. [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)
+## 18. [The Cadillac Vistiq is a luxuriously good deal, but maybe not for long](https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-11-28 16:43
+- **Thoi gian dang:** 2026-11-29 17:35
 
-> A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.
+> The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.
 
 ---
 
-## 15. [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
+## 19. [TechCrunch Mobility: Uber and Nuro enter Waymo’s turf](https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-11-28 14:00
+- **Thoi gian dang:** 2026-11-29 17:06
 
-> Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.
+> Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
 
 ---
 
-## 16. [Nvidia hits pause on chip shipments to Southeast Asia](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
+## 20. [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-11-26 20:03
+- **Thoi gian dang:** 2026-11-29 15:36
 
-> Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.
-
----
-
-## 17. [Is Alice Huang a spy or not?](https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-11-26 20:00
-
-> The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.
+> Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.
 
 ---
 
-## 18. [X finally gets parental controls after 20 years](https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-11-26 19:31
-
-> Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.
-
----
-
-## 19. [A month with the iPhone Duo has changed how I use my phone](https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-11-26 17:00
-
-> From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.
-
----
-
-## 20. [Grand Theft Auto VI proves why efficiency isn’t a virtue](https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-11-26 16:00
-
-> On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.
-
----
-
-## 21. [Almost every great Black Friday deal is still available](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)
+## 21. [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]
+> Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]
 
 ---
 
-## 22. [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale)
+## 22. [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, […]
+> Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]
 
 ---
 
-## 23. [A tech girlie’s Black Friday guide to fabulous nails](https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday)
+## 23. [Lip Critic’s Theft World is a thrilling blast of electro-punk](https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime […]
+> I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]
 
 ---
 
-## 24. [People are pissed about Shrek 5’s new look](https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look)
+## 24. [My Frame TV died on Black Friday, so I bought a Hisense instead](https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even […]
+> It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t […]
 
 ---
 
-## 25. [Birdbuddy’s latest smart feeders are still at their low Black Friday prices](https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale)
+## 25. [RuneScape breached, dev says change your password ASAP](https://www.theverge.com/tech/1045947/runescape-breach)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook, is on sale directly from […]
+> RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]
 
 ---
 
-## 26. [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)
+## 26. [Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday](https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]
+> Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, […]
 
 ---
 
-## 27. [You can save $20 on Nimble’s splittable 10,000mAh power bank right now](https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale)
+## 27. [These are some of our favorite Cyber Monday deals under $100](https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to all four colors, too, though the blue hue is currently only available directly from […]
+> Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Below, we’ve rounded up a range of great stuff […]
 
 ---
 
-## 28. [You can get a Pixel 11 Pro for what flagship phones used to cost](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale)
+## 28. [These Cyber Monday deals help take some of the sting out of buying a laptop](https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half. But let’s turn back the clock for a moment […]
+> Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, […]
 
 ---
 
-## 29. [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday)
+## 29. [Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else. They just want to gift something cool (or get something nice for […]
+> Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]
 
 ---
 
-## 30. [Police reportedly turn water cannons on protesters outside Meta offices in India](https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices)
+## 30. [These early Cyber Monday gaming laptop deals offer the most GPU for the least money](https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi's Bharatiya Janata Party (BJP) and censoring Congress party […]
+> Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There […]
 
 ---

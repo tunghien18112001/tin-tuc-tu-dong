@@ -1,12 +1,93 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 03/12/2026 04:13 (gio Viet Nam)
+> Cap nhat lan cuoi: 04/12/2026 07:49 (gio Viet Nam)
 
 > Tong so bai: 30
 
 ---
 
-## 1. [Canada warns some public websites may go offline after AI cyber threats](https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss)
+## 1. [Why people see totally different social media comments](https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-04 00:14
+
+> Why do Facebook and Instagram show different comments to different people and does it matter?
+
+---
+
+## 2. [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-03 23:02
+
+> The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.
+
+---
+
+## 3. [The biggest revelations of Jensen Huang's week in Washington](https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-03 22:51
+
+> The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.
+
+---
+
+## 4. [China seeks to regulate relationships between humans and robots](https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-03 18:53
+
+> The proposed rules aim to stop people falling in love with robots and curb "excessive emotional companionship".
+
+---
+
+## 5. [What is the threat to online security and how worried should we be?](https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-03 17:33
+
+> The US government warns firms should upgrade their cyber-security in response to advances in technology.
+
+---
+
+## 6. [Tech companies issue urgent call for advanced security over AI threat](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-03 14:55
+
+> Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.
+
+---
+
+## 7. [Hospitals, schools and power plants to be banned from paying hacker ransoms](https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-03 00:52
+
+> Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.
+
+---
+
+## 8. [Huang's Nvidia comeback sends troubling message to women, tech leaders say](https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-03 00:31
+
+> The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.
+
+---
+
+## 9. ['It used to be against my morals': The young defence entrepreneurs](https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-03 00:08
+
+> The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.
+
+---
+
+## 10. [Canada warns some public websites may go offline after AI cyber threats](https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-02 17:43
@@ -15,263 +96,182 @@
 
 ---
 
-## 2. [Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal](https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-02 16:12
-
-> The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.
-
----
-
-## 3. [Universal Credit back online six days after cyber attack hit DWP](https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-02 13:10
-
-> Millions of people lost access to online services following the cyber attack.
-
----
-
-## 4. [Institute unsure AI-assisted mathematician can claim $1m prize](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-02 07:15
-
-> Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.
-
----
-
-## 5. [Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy](https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-02 04:40
-
-> The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.
-
----
-
-## 6. [Could hackers take control of your car?](https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-02 00:49
-
-> Automotive security experts warn that cars are increasingly likely to be attacked by hackers.
-
----
-
-## 7. [How Nvidia became a money-making machine worth trillions](https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-01 10:22
-
-> In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.
-
----
-
-## 8. [Anthropic says it has found theoretical weaknesses in encryption technology](https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-01 08:40
-
-> It says the results do not have consequences for today’s security systems but raise questions about the future of online security.
-
----
-
-## 9. [DWP cyber attack likely carried out using AI, says Burnham](https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-11-30 18:23
-
-> Online pensions and benefits systems are still offline following an attack which began on Thursday.
-
----
-
-## 10. [Three questions facing Nvidia's Jensen Huang as he appears before Congress](https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-11-30 10:17
-
-> The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.
-
----
-
-## 11. [Someone made a website to help you find your Spotify Wrapped Audio Twin](https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/)
+## 11. [T. Rowe Price raises $880M for late-stage startups](https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-02 20:53
+- **Thoi gian dang:** 2026-12-04 00:38
 
-> Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.
+> T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.
 
 ---
 
-## 12. [Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)
+## 12. [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-02 20:46
+- **Thoi gian dang:** 2026-12-04 00:35
 
-> The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.
+> Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.
 
 ---
 
-## 13. [Flock to lay off 28% of its staff](https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/)
+## 13. [Jensen Huang lied to Congress and should be prosecuted, Warren says](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-02 19:39
+- **Thoi gian dang:** 2026-12-04 00:14
 
-> The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.
+> The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.
 
 ---
 
-## 14. [Perplexity caught an autonomous AI hacker trying to steal tokens](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)
+## 14. [Inference startup Baseten raises $3B at $30B valuation](https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-02 19:29
+- **Thoi gian dang:** 2026-12-03 23:49
 
-> The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.
+> This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.
 
 ---
 
-## 15. [Mastodon redesigns its app, putting custom feeds in the spotlight](https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/)
+## 15. [Trump backs congressional investigation into Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-02 19:10
+- **Thoi gian dang:** 2026-12-03 22:46
 
-> With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.
+> President Trump signaled that he supported a "strong, tough, and concise" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.
 
 ---
 
-## 16. [Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients](https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/)
+## 16. [Vibe-coding startups look to advertising for growth, but spam risks loom](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-02 19:08
+- **Thoi gian dang:** 2026-12-03 22:22
 
-> An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.
+> Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.
 
 ---
 
-## 17. [Twitch CEO Dan Clancy is stepping down after nearly four years at the helm](https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/)
+## 17. [US banks are sharing Social Security numbers with advertising giants Reddit and X](https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-02 18:35
+- **Thoi gian dang:** 2026-12-03 22:10
 
-> Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.
+> One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.
 
 ---
 
-## 18. [AI software factories still need human help, says Sonar CEO Tariq Shaukat](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)
+## 18. [Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-02 17:02
+- **Thoi gian dang:** 2026-12-03 21:58
 
-> "At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context."
+> Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.
 
 ---
 
-## 19. [Android’s new voice broadcasting feature could make noisy places more accessible](https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/)
+## 19. [Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-02 17:00
+- **Thoi gian dang:** 2026-12-03 21:43
 
-> Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.
+> Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.
 
 ---
 
-## 20. [Nvidia CEO Jensen Huang’s hearing in a word: Yikes](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)
+## 20. [The most important indicator in AI hasn’t turned red yet](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-02 16:55
+- **Thoi gian dang:** 2026-12-03 19:59
 
-> In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.
+> Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.
 
 ---
 
-## 21. [Google says its new Gemini 4 voice model is faster — and can speak before you do](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)
+## 21. [Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks](https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a "proactive video" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]
+> At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an "abundant" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said […]
 
 ---
 
-## 22. [Xbox is cracking down on achievement stacking](https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review)
+## 22. [Silicon Valley, is this your king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. "Achievements are a record of what players have accomplished, and that record should mean something," Xbox CTO Scott Van Vliet […]
+> You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]
 
 ---
 
-## 23. [This big and bold Bose Bluetooth speaker is $120 off right now](https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale)
+## 23. [Rumors of the encryption AI apocalypse keep coming](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67 water and dust resistance rating, […]
+> The warnings have become dire. "Do not ignore this. Do not underestimate it," Cloudflare CEO Matthew Prince wrote on X. "hearing … it's probably over for [Bitcoin]," read a popular X post. More advanced encryption standards are needed "as soon as possible," declared a group of some of the world's most powerful tech companies. Rumors […]
 
 ---
 
-## 24. [Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress](https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress)
+## 24. [9 big moments from Jensen Huang’s hearing](https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national security concerns. House Foreign Affairs Committee Chair Brian Mast (R-FL), […]
+> Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was […]
 
 ---
 
-## 25. [Want to do your own peptide research? There’s a data problem](https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap)
+## 25. [Congress to Jensen: Seriously?](https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. Show me the data. This is usually the first ask when it comes to evaluating any kind of health claim. […]
+> In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the first few […]
 
 ---
 
-## 26. [Twitch’s CEO is stepping down](https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down)
+## 26. [Twitch’s new CEO says gaming prepared him to become an executive](https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, but Clancy says he'll remain CEO until a new one takes over and will also stick around to support them during the transition. "You may be asking why I […]
+> Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled "How Gaming Prepared Me for the Business […]
 
 ---
 
-## 27. [Mastodon launches a big update with pop-out composer and a visual refresh](https://www.theverge.com/tech/1048839/mastodon-redesign-5-update)
+## 27. [Google’s easy-to-use mesh router is on sale for nearly a third of its usual price](https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's sidebar, now more clearly displays visibility, language, and quote settings in the 5.0 update, and allows […]
+> When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the prospect of equipping […]
 
 ---
 
-## 28. [Instagram bans ‘unlabeled realistic AI content’ from recommendations](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)
+## 28. [OpenAI slapped with a human rights complaint over its climate pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making "unlabeled realistic AI content" ineligible to appear in recommendations. The new image labeling rule […]
+> OpenAI is failing to prevent "human rights harms" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is "failing to take adequate action to prevent or mitigate the human rights harms to […]
 
 ---
 
-## 29. [The latest deals on iPads have erased their price increases](https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple)
+## 29. [Sony is offering preorders for refurbished PS5s — this is where we’re at](https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Cyber Monday is a thing of the past, but some very good deals have stuck around. The latest 13-inch iPad Pro, the 11-inch iPad Air, and even the new 8-inch iPad Mini are selling at either their lowest prices yet, or the lowest we’ve seen them in months, following Apple’s late June price increases. Amazon […]
+> If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must […]
 
 ---
 
-## 30. [Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing](https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai)
+## 30. [Amazon and Best Buy are running ‘buy two get one free’ video game sales](https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Algoriddim's djay Pro 6 adds a host of new AI-powered features that can do everything, even basically DJ for you. TrackSense analyzes all your songs, whether they're stored locally or streamed from Apple Music or Spotify, and can identify individual musical phrases, verses, choruses, drops, and more. All of this analysis runs locally, not in […]
+> Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, […]
 
 ---

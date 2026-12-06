@@ -1,21 +1,57 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 05/12/2026 14:15 (gio Viet Nam)
+> Cap nhat lan cuoi: 06/12/2026 14:02 (gio Viet Nam)
 
 > Tong so bai: 30
 
 ---
 
-## 1. [Keep AI under human control or risk extinction, Anthropic investor warns](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
+## 1. [Hits, misses and hidden gems - the games that made 2026](https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-05 06:57
+- **Thoi gian dang:** 2026-12-06 00:37
+
+> These are the games that caught our attention, and what they told us about the wider video game industry.
+
+---
+
+## 2. [OpenAI and Anthropic say their discovery prompted US encryption warning](https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-05 20:56
+
+> The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.
+
+---
+
+## 3. [Keep AI under human control or risk extinction, Anthropic investor warns](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-05 10:59
 
 > Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects "human extinction in the next few years".
 
 ---
 
-## 2. [The biggest revelations of Jensen Huang's week in Washington](https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss)
+## 4. [Anthropic investor warns of 'human extinction' threat from AI](https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-05 09:14
+
+> Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.
+
+---
+
+## 5. [Meet the face behind a viral AI chatbot](https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-05 07:48
+
+> An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.
+
+---
+
+## 6. [The biggest revelations of Jensen Huang's week in Washington](https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-05 02:08
@@ -24,7 +60,7 @@
 
 ---
 
-## 3. [Nvidia shares tumble and US markets slide on ongoing AI concerns](https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss)
+## 7. [Nvidia shares tumble and US markets slide on ongoing AI concerns](https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-04 21:14
@@ -33,7 +69,7 @@
 
 ---
 
-## 4. [Tech giants agree to 10 rules for AI development after meeting with the King](https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss)
+## 8. [Tech giants agree to 10 rules for AI development after meeting with the King](https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-04 18:26
@@ -42,7 +78,7 @@
 
 ---
 
-## 5. [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)
+## 9. [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-04 12:41
@@ -51,7 +87,7 @@
 
 ---
 
-## 6. [Game companies told to do more to protect children from loot boxes](https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss)
+## 10. [Game companies told to do more to protect children from loot boxes](https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-04 10:31
@@ -60,43 +96,61 @@
 
 ---
 
-## 7. [Bitcoin hits two-year low over AI encryption fears](https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss)
+## 11. [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
 
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-04 10:09
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-05 20:22
 
-> Some of the world's biggest tech firms have urged organisations to update their encryption systems.
-
----
-
-## 8. [Why people see totally different social media comments](https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-04 00:14
-
-> Why do Facebook and Instagram show different comments to different people and does it matter?
+> OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.
 
 ---
 
-## 9. [China seeks to regulate relationships between humans and robots](https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss)
+## 12. [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
 
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-03 18:53
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-05 18:51
 
-> The proposed rules aim to stop people falling in love with robots and curb "excessive emotional companionship".
-
----
-
-## 10. [What is the threat to online security and how worried should we be?](https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-03 17:33
-
-> The US government warns firms should upgrade their cyber-security in response to advances in technology.
+> YouTube stopped short of removing or fully demonetizing AI-generated music.
 
 ---
 
-## 11. [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
+## 13. [XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package](https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-05 17:00
+
+> The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.
+
+---
+
+## 14. [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-05 16:45
+
+> Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.
+
+---
+
+## 15. [Pebble’s $75 ring puts AI agents at your fingertips](https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-05 16:15
+
+> Pebble's Index 01 can take good notes and reminders, even if you don't use AI.
+
+---
+
+## 16. [8 more iPhone Duo apps that put its foldable screen to good use](https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-05 15:18
+
+> With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.
+
+---
+
+## 17. [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-05 01:29
@@ -105,7 +159,7 @@
 
 ---
 
-## 12. [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
+## 18. [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-05 00:14
@@ -114,7 +168,7 @@
 
 ---
 
-## 13. [Yo is back to remind us of a time when the internet was fun](https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/)
+## 19. [Yo is back to remind us of a time when the internet was fun](https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-04 22:22
@@ -123,7 +177,7 @@
 
 ---
 
-## 14. [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)
+## 20. [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-04 22:07
@@ -132,146 +186,92 @@
 
 ---
 
-## 15. [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
+## 21. [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-04 21:02
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.
-
----
-
-## 16. [India gives global startup investors a clearer tax playbook after Tiger Global setback](https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-04 20:51
-
-> Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.
+> Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]
 
 ---
 
-## 17. [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)
+## 22. [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-04 18:52
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.
-
----
-
-## 18. [No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)](https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-04 14:29
-
-> The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.
+> A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a "yo" to a friend - literally just the word "yo" - and then they could send one back. That was it. It eventually added some actual features, but […]
 
 ---
 
-## 19. [Data centers and startups face big changes with new permitting bill](https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/)
+## 23. [Fortnite launches its ‘next era’ with a new way to play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-04 14:14
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.
-
----
-
-## 20. [The biggest obstacle to runaway AI is paying for compute](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-04 13:00
-
-> A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.
+> Epic Games is rebooting Fortnite once again, and the game's "next era," called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]
 
 ---
 
-## 21. [Chamberlain is giving itself a permanent license to your data and may use it to train AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license)
+## 24. [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the "frontier SI companies" referred to […]
+
+---
+
+## 25. [Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google](https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launching […]
+
+---
+
+## 26. [Hallmark’s PlayStation ornament is a great console replica for just $20](https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. […]
+
+---
+
+## 27. [How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]
+
+---
+
+## 28. [Solitaire is having a moment](https://www.theverge.com/entertainment/1050453/solitaire-games-2026)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there […]
+
+---
+
+## 29. [A great new app for saving almost anything](https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade […]
+
+---
+
+## 30. [Chamberlain is giving itself a permanent license to your data and may use it to train AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
 > Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]
-
----
-
-## 22. [TSMC breaks ground on fifth Arizona chipmaking plant](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]
-
----
-
-## 23. [Drugs aren’t good for everyone](https://www.theverge.com/tldr/1050779/dare-for-adults)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]
-
----
-
-## 24. [Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook](https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]
-
----
-
-## 25. [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]
-
----
-
-## 26. [Trump is flip-flopping on Jensen Huang — or is he?](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been "nothing criminal, certainly." Just one day earlier, Trump told The New York Times that "Republicans should […]
-
----
-
-## 27. [Apple’s latest entry-level AirPods are on sale for just $99 today](https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […]
-
----
-
-## 28. [Sonos adds iPhone home screen widgets to its iOS app](https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos […]
-
----
-
-## 29. [The director of The Incredibles made a slick sci-fi caper for Netflix](https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film […]
-
----
-
-## 30. [Jensen Huang’s testimony does not compute](https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have […]
 
 ---

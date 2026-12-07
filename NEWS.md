@@ -1,21 +1,30 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 06/12/2026 14:02 (gio Viet Nam)
+> Cap nhat lan cuoi: 07/12/2026 14:39 (gio Viet Nam)
 
 > Tong so bai: 30
 
 ---
 
-## 1. [Hits, misses and hidden gems - the games that made 2026](https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss)
+## 1. [India wants to be a chip powerhouse. What's standing in its way?](https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-06 00:37
+- **Thoi gian dang:** 2026-12-07 00:28
+
+> Despite a government push, catching up with Taiwan or South Korea will take time, say experts.
+
+---
+
+## 2. [Hits, misses and hidden gems - the games that made 2026](https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-06 10:17
 
 > These are the games that caught our attention, and what they told us about the wider video game industry.
 
 ---
 
-## 2. [OpenAI and Anthropic say their discovery prompted US encryption warning](https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss)
+## 3. [OpenAI and Anthropic say their discovery prompted US encryption warning](https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-05 20:56
@@ -24,7 +33,7 @@
 
 ---
 
-## 3. [Keep AI under human control or risk extinction, Anthropic investor warns](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
+## 4. [Keep AI under human control or risk extinction, Anthropic investor warns](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-05 10:59
@@ -33,7 +42,7 @@
 
 ---
 
-## 4. [Anthropic investor warns of 'human extinction' threat from AI](https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss)
+## 5. [Anthropic investor warns of 'human extinction' threat from AI](https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-05 09:14
@@ -42,7 +51,7 @@
 
 ---
 
-## 5. [Meet the face behind a viral AI chatbot](https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss)
+## 6. [Meet the face behind a viral AI chatbot](https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-05 07:48
@@ -51,7 +60,7 @@
 
 ---
 
-## 6. [The biggest revelations of Jensen Huang's week in Washington](https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss)
+## 7. [The biggest revelations of Jensen Huang's week in Washington](https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-05 02:08
@@ -60,7 +69,7 @@
 
 ---
 
-## 7. [Nvidia shares tumble and US markets slide on ongoing AI concerns](https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss)
+## 8. [Nvidia shares tumble and US markets slide on ongoing AI concerns](https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-04 21:14
@@ -69,7 +78,7 @@
 
 ---
 
-## 8. [Tech giants agree to 10 rules for AI development after meeting with the King](https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss)
+## 9. [Tech giants agree to 10 rules for AI development after meeting with the King](https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-04 18:26
@@ -78,7 +87,7 @@
 
 ---
 
-## 9. [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)
+## 10. [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-04 12:41
@@ -87,16 +96,61 @@
 
 ---
 
-## 10. [Game companies told to do more to protect children from loot boxes](https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss)
+## 11. [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
 
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-04 10:31
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-06 21:42
 
-> The government says agreements with game companies are not working, but stops short of legislation.
+> Anything is recommending that its app-building customers migrate to rival Replit.
 
 ---
 
-## 11. [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
+## 12. [SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-06 21:03
+
+> This was probably inevitable.
+
+---
+
+## 13. [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-06 20:29
+
+> The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.
+
+---
+
+## 14. [TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-06 17:05
+
+> Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+
+---
+
+## 15. [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-06 16:32
+
+> Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”
+
+---
+
+## 16. [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-06 16:00
+
+> Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
+
+---
+
+## 17. [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-05 20:22
@@ -105,7 +159,7 @@
 
 ---
 
-## 12. [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
+## 18. [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-05 18:51
@@ -114,7 +168,7 @@
 
 ---
 
-## 13. [XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package](https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/)
+## 19. [XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package](https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-05 17:00
@@ -123,7 +177,7 @@
 
 ---
 
-## 14. [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
+## 20. [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-05 16:45
@@ -132,61 +186,61 @@
 
 ---
 
-## 15. [Pebble’s $75 ring puts AI agents at your fingertips](https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/)
+## 21. [Trump reportedly used TikTok settlement to fund DC arch and ballroom projects](https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-05 16:15
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Pebble's Index 01 can take good notes and reminders, even if you don't use AI.
-
----
-
-## 16. [8 more iPhone Duo apps that put its foldable screen to good use](https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-05 15:18
-
-> With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.
+> The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]
 
 ---
 
-## 17. [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
+## 22. [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-05 01:29
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."
-
----
-
-## 18. [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-05 00:14
-
-> Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.
+> We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]
 
 ---
 
-## 19. [Yo is back to remind us of a time when the internet was fun](https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/)
+## 23. [The uncredited father of the CD has died](https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-04 22:22
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.
-
----
-
-## 20. [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-04 22:07
-
-> You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.
+> James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have […]
 
 ---
 
-## 21. [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
+## 24. [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]
+
+---
+
+## 25. [Framework’s Laptop 12 is still flawed but it’s more fun with Linux](https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, […]
+
+---
+
+## 26. [There are too many yearly app recaps](https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't […]
+
+---
+
+## 27. [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -195,7 +249,7 @@
 
 ---
 
-## 22. [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back)
+## 28. [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -204,7 +258,7 @@
 
 ---
 
-## 23. [Fortnite launches its ‘next era’ with a new way to play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person)
+## 29. [Fortnite launches its ‘next era’ with a new way to play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -213,65 +267,11 @@
 
 ---
 
-## 24. [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
+## 30. [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
 > OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the "frontier SI companies" referred to […]
-
----
-
-## 25. [Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google](https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launching […]
-
----
-
-## 26. [Hallmark’s PlayStation ornament is a great console replica for just $20](https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. […]
-
----
-
-## 27. [How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]
-
----
-
-## 28. [Solitaire is having a moment](https://www.theverge.com/entertainment/1050453/solitaire-games-2026)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there […]
-
----
-
-## 29. [A great new app for saving almost anything](https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade […]
-
----
-
-## 30. [Chamberlain is giving itself a permanent license to your data and may use it to train AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]
 
 ---

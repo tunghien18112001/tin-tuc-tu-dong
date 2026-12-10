@@ -1,277 +1,277 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 09/12/2026 17:54 (gio Viet Nam)
+> Cap nhat lan cuoi: 10/12/2026 21:07 (gio Viet Nam)
 
 > Tong so bai: 30
 
 ---
 
-## 1. [Hacking suspects face online curbs in UK cyber crime action plan](https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss)
+## 1. [Hargreaves Lansdown customers struggle to access checking service after cyber-attack](https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-09 10:44
+- **Thoi gian dang:** 2026-12-10 13:26
 
-> Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.
+> Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.
 
 ---
 
-## 2. [Anthropic tries to block Claude AI from being used to crack security systems](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)
+## 2. [ChatGPT spots man is having stroke in chat about tech support](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-09 09:49
+- **Thoi gian dang:** 2026-12-10 11:32
 
-> Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
+> ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.
 
 ---
 
-## 3. [AI warning from doctors as families blame ChatGPT for sons' deaths](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)
+## 3. [Data of 1.7 million passengers stolen in Singapore Changi airport hack](https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-09 06:45
+- **Thoi gian dang:** 2026-12-10 11:25
+
+> The airport is now warning passengers to be on alert for scam calls or emails.
+
+---
+
+## 4. [Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-10 10:10
+
+> Huang's conduct has led to several investigations into Nvidia's operations.
+
+---
+
+## 5. [Ofcom not 'shying away from fight' with tech firms on under-16s social media ban](https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-10 08:18
+
+> The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.
+
+---
+
+## 6. [More kids on Instagram and TikTok than before Australia's social media ban, survey shows](https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-10 03:04
+
+> More children reported using eight out of ten platforms than they did before the ban came into effect.
+
+---
+
+## 7. [NI numbers and account information stolen in Hargreaves Lansdown cyber-attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-09 19:19
+
+> Other personal information including names and dates of birth was compromised in the incident.
+
+---
+
+## 8. [Businesses told to patch systems over vulnerability in Microsoft software](https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-09 19:05
+
+> The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.
+
+---
+
+## 9. [Megaspeed denies links to man accused of diverting Nvidia chips to China](https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-09 17:45
+
+> Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.
+
+---
+
+## 10. [AI warning from doctors as families blame ChatGPT for sons' deaths](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-09 13:09
 
 > Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
 
 ---
 
-## 4. ['No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack](https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-09 06:25
-
-> Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.
-
----
-
-## 5. [A resurgence for the soap that grows on trees](https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-09 00:00
-
-> After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.
-
----
-
-## 6. [World on borrowed time with AI safety, Microsoft warns](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-08 17:47
-
-> Microsoft president Brad Smith says the world should not wait for "something truly catastrophic" before acting.
-
----
-
-## 7. [Social media ban will be 'emergency brake' for online harm to children, government says](https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-08 17:14
-
-> The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.
-
----
-
-## 8. [Retail giant Woolworths and Australia Post hit by suspected cyber-attacks](https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-08 11:35
-
-> The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.
-
----
-
-## 9. [Nvidia made 'non-public' agreement with China, top lawyer tells Congress](https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-08 10:17
-
-> Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.
-
----
-
-## 10. [Seven key questions about the UK's social media ban for under-16s](https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-08 09:59
-
-> When will the social media ban come in, what's included, how will age checks work and other questions answered.
-
----
-
-## 11. [Fusion startup Realta clears a key heat threshold on the road to a power plant](https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/)
+## 11. [Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers](https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-09 10:00
+- **Thoi gian dang:** 2026-12-10 14:00
 
-> Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.
+> Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.
 
 ---
 
-## 12. [Elon Musk’s Tesla-SpaceX mega-merger was never going to add up](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)
+## 12. [Government immigration systems around the world exposed millions of people’s passports and travel data](https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-08 23:54
+- **Thoi gian dang:** 2026-12-10 13:00
 
-> A whole list of reasons killed the merger. Even so, these companies will continue to get closer.
+> A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.
 
 ---
 
-## 13. [Microsoft calls for AI laws, warning that agents are slipping out of human control](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)
+## 13. [Palantir alums hit $1.35B valuation betting on what AI coding tools miss](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-08 23:06
+- **Thoi gian dang:** 2026-12-10 13:00
 
-> Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.
+> Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.
 
 ---
 
-## 14. [Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round](https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/)
+## 14. [Uber launches EV charging features to get more drivers to go electric](https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-08 22:54
+- **Thoi gian dang:** 2026-12-10 13:00
 
-> Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.
+> The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.
 
 ---
 
-## 15. [Vevo is shutting down in 2027](https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/)
+## 15. [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-08 21:26
+- **Thoi gian dang:** 2026-12-10 02:00
 
-> Artists’ music videos will continue to be accessible through their official YouTube channels.
+> Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.
 
 ---
 
-## 16. [Making sense of Silicon Valley’s fears of broken web encryption](https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/)
+## 16. [Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-08 21:20
+- **Thoi gian dang:** 2026-12-10 00:38
 
-> Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.
+> Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.
 
 ---
 
-## 17. [Concept raises $18M to teach AI agents how to be good coworkers](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
+## 17. [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-08 20:32
+- **Thoi gian dang:** 2026-12-09 22:26
 
-> “When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”
+> A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.
 
 ---
 
-## 18. [Interesting fact: Nvidia took Enron’s place on the S&P 500](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/)
+## 18. [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-08 20:08
+- **Thoi gian dang:** 2026-12-09 22:19
 
-> For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.
+> Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.
 
 ---
 
-## 19. [Anthropic bans use of Claude to research vulnerabilities in widely used encryption](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/)
+## 19. [Nvidia has reduced CEO Jensen Huang’s salary to $1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-08 19:45
+- **Thoi gian dang:** 2026-12-09 21:48
 
-> Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.
+> In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.
 
 ---
 
-## 20. [Quiver debuts a newsreader that uses AI to organize articles by topic](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)
+## 20. [Oura faces U.S. patent setback in smart ring battle with Ultrahuman](https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-08 18:04
+- **Thoi gian dang:** 2026-12-09 21:43
 
-> Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.
+> A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.
 
 ---
 
-## 21. [Spotify is cutting 5 percent of its global workforce](https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce)
+## 21. [I wore Google’s trendy new AI glasses for a week](https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Spotify has announced that it's laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. A further 250 employees could lose their jobs next year, with those cuts subject to workers council consultation. Spotify co-CEOs Alex Norström and Gustav Söderström announced the layoffs in a blog post today, […]
+> Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]
 
 ---
 
-## 22. [Skydance’s co-CEO thinks it could be as big as YouTube](https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube)
+## 22. [Xiaomi 18 boasts the best of the 18 Pro’s camera](https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, "We believe we can compete with YouTube in terms of eyeballs," as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which […]
+> The Xiaomi 18 flagship has belatedly launched in China - joining the 18 Pro, 18 Pro Max, and 18 Fold - and on paper it looks like the phone I'd pick over either Pro model. That's because it has many of the same specs, including the excellent rear cameras, but drops the unnecessary extra cost […]
 
 ---
 
-## 23. [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)
+## 23. [How do you capture a data center?](https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]
+> A few years ago - before data centers were the hot-button issue they are now - I saw photographs of these enormous gray boxes coming out of Loudoun County, Virginia. The images were striking, beautiful, strange. They were captured by a photographer named Stephen Voss. This area of Virginia, not far from Washington, was (and […]
 
 ---
 
-## 24. [Apple’s robot HomeView may launch next year](https://www.theverge.com/tech/1052352/apple-robot-homeview)
+## 24. [Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs](https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share "design elements" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]
+> Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvidia isn't saying what took so long to get Reflex […]
 
 ---
 
-## 25. [Brand-new PS5 games can ship on disc in 2028](https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline)
+## 25. [Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out](https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though […]
+> Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a rechargeable battery and an integrated solar panel so it doesn't […]
 
 ---
 
-## 26. [With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case](https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case)
+## 26. [House House confirms it pulled Untitled Goose Game from Xbox](https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring […]
+> Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a "priority" target in 2025 because of the company's connections with Israel and the Israeli military, and House House this year […]
 
 ---
 
-## 27. [DOJ links Megaspeed to alleged Nvidia chip smuggling](https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj)
+## 27. [OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others](https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan "Wally" Liaw, […]
+> OpenAI detailed new safeguards in ChatGPT to intervene in conversations that "show persistent and concerning interest in violence," including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as "indicating a potential risk of harm to others." The […]
 
 ---
 
-## 28. [Vampire Survivors is joining Netflix’s TV games lineup](https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game)
+## 28. [Dune: Part Three ends the trilogy in breathtaking form](https://www.theverge.com/entertainment/1052942/dune-part-three-review)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer […]
+> With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two feel like prime examples of what is captivating about classic cinema. Dune: Part Three is an even more intricate […]
 
 ---
 
-## 29. [A data center trade group set new standards for companies](https://www.theverge.com/news/1052007/data-center-coalition-standards)
+## 29. [Just how shady is Trump’s Nvidia stock?](https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]
+> In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang back, the move fit a […]
 
 ---
 
-## 30. [Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)
+## 30. [The Verge’s 2026 gift guide for dads](https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: "Humanity has lost control, collectively, over the AI we have created." The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]
+> Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated this […]
 
 ---

@@ -1,12 +1,57 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 11/12/2026 21:43 (gio Viet Nam)
+> Cap nhat lan cuoi: 12/12/2026 21:31 (gio Viet Nam)
 
 > Tong so bai: 30
 
 ---
 
-## 1. [Oil price falls to lowest since August on US-Iran war peace hopes](https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss)
+## 1. [Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-12 11:14
+
+> Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted
+
+---
+
+## 2. [Jensen Huang was unsure if he had security clearance. How is that possible?](https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-11 21:49
+
+> The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.
+
+---
+
+## 3. [Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-11 20:56
+
+> The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.
+
+---
+
+## 4. [Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems](https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-11 16:21
+
+> Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.
+
+---
+
+## 5. [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-11 16:02
+
+> Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.
+
+---
+
+## 6. [Oil price falls to lowest since August on US-Iran war peace hopes](https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-11 13:53
@@ -15,16 +60,7 @@
 
 ---
 
-## 2. [Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-11 12:45
-
-> The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.
-
----
-
-## 3. [Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales](https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss)
+## 7. [Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales](https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-11 11:15
@@ -33,7 +69,7 @@
 
 ---
 
-## 4. [Who is Time Person of The Year Dario Amodei?](https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss)
+## 8. [Who is Time Person of The Year Dario Amodei?](https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-11 04:44
@@ -42,7 +78,7 @@
 
 ---
 
-## 5. [Why packaging is becoming collectable](https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss)
+## 9. [Why packaging is becoming collectable](https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-11 00:02
@@ -51,7 +87,7 @@
 
 ---
 
-## 6. [AI firms want Australia to change copyright laws - artists are crying foul](https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss)
+## 10. [AI firms want Australia to change copyright laws - artists are crying foul](https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-10 19:28
@@ -60,43 +96,70 @@
 
 ---
 
-## 7. [ChatGPT spots man is having stroke in chat about tech support](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss)
+## 11. [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
 
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-10 16:09
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-12 00:11
 
-> ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.
-
----
-
-## 8. [Hargreaves Lansdown customers struggle to access checking service after cyber-attack](https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-10 13:26
-
-> Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.
+> Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.
 
 ---
 
-## 9. [Data of 1.7 million passengers stolen in Singapore Changi airport hack](https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss)
+## 12. [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
 
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-10 11:25
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-11 20:57
 
-> The airport is now warning passengers to be on alert for scam calls or emails.
-
----
-
-## 10. [Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-10 10:10
-
-> Huang's conduct has led to several investigations into Nvidia's operations.
+> SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?
 
 ---
 
-## 11. [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
+## 13. [Anthropic co-founder Tom Brown is giving kids a piece of the AI boom](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-11 18:35
+
+> Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.
+
+---
+
+## 14. [Threads gets its own version of Instagram’s ‘Close Friends’](https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-11 17:45
+
+> Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.
+
+---
+
+## 15. [SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-11 16:10
+
+> Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.
+
+---
+
+## 16. [Sex, drugs, and security clearances: The trouble with nationalizing AI](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-11 16:05
+
+> U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.
+
+---
+
+## 17. [Jensen Huang had another bad day in Congress](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-11 15:59
+
+> "I don't know if it's criminal activity or just incredible negligence," Rep. Pat Fallon told reporters. "It's just nothing good."
+
+---
+
+## 18. [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-11 07:41
@@ -105,7 +168,7 @@
 
 ---
 
-## 12. [Ex-special forces founders raise $24.5M to bring military tactics to disasters](https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/)
+## 19. [Ex-special forces founders raise $24.5M to bring military tactics to disasters](https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-11 06:13
@@ -114,164 +177,101 @@
 
 ---
 
-## 13. [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
+## 20. [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-11 00:55
 
-> Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.
+> Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.
 
 ---
 
-## 14. [It shouldn’t be this easy to launch an online smear campaign](https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-10 23:08
-
-> The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.
-
----
-
-## 15. [StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4](https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-10 22:56
-
-> On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.
-
----
-
-## 16. [Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-10 22:26
-
-> This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.
-
----
-
-## 17. [Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims](https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-10 21:58
-
-> The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.
-
----
-
-## 18. [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-10 21:20
-
-> The embattled Nvidia CEO testified in Congress for the third time this month.
-
----
-
-## 19. [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-10 21:14
-
-> After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its "reckless pace of AI development."
-
----
-
-## 20. [AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-10 21:09
-
-> Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.
-
----
-
-## 21. [Everything looks like GTA VI now](https://www.theverge.com/entertainment/1054067/gta-6-real-world)
+## 21. [Teenage Engineering’s KO-Amp is almost a knockout](https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Play too much Grand Theft Auto VI and you might experience some strange symptoms. Maybe you find yourself frustrated in real-world traffic because you can't zip around like in the game. Maybe you're more aware of the police that seem to be lurking around every corner. Or maybe you find yourself parked outside of a […]
+> The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the […]
 
 ---
 
-## 22. [Meta’s Muse Charm is a little too cute](https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review)
+## 22. [Time to get back into Fortnite](https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]
+> Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks Communicator, testing the […]
 
 ---
 
-## 23. [Elizabeth Warren is sharpening her knives for the AI industry](https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang)
+## 23. [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. "Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause," Warren said in a speech at […]
+> Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]
 
 ---
 
-## 24. [2026 was a year for the film nerds](https://www.theverge.com/entertainment/1048359/film-2026)
+## 24. [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Times are strange in Hollywood. Consolidation is threatening the established order, new formats are destroying attention spans, and the murky shadow of AI looms large. All of those things, along with dangers we're not even aware of yet, could one day completely upend the way you experience movies. But we're not there yet - in […]
+> Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]
 
 ---
 
-## 25. [After outcry, Chamberlain decides it doesn’t own your data](https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property)
+## 25. [The best microSD Express card for the Switch 2 is the cheapest one you can find](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]
+> Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase […]
 
 ---
 
-## 26. [Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards](https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards)
+## 26. [Matic is making a robot with arms](https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: "Free Palestine." After giving the audience nearly half a minute to clap and shout, he added a call to action: He asked […]
+> The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline "A helping hand." An accompanying image reveals the robot is about the size of a […]
 
 ---
 
-## 27. [Fallout season 3 streams in the summer](https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video)
+## 27. [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store. It's less than a minute long, but the clip shows the main cast of characters all in very different […]
+> Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]
 
 ---
 
-## 28. [The next BioShock is a new shooter called Memento Mori](https://www.theverge.com/games/1054313/bioshock-memento-mori-remake)
+## 28. [Resident Evil Requiem is half off for the first time for a few more hours](https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a release window, but the remake is set to launch in early 2028 on […]
+> The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the […]
 
 ---
 
-## 29. [The Game Awards 2026: All the biggest news and trailers](https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements)
+## 29. [Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy](https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one. Big Walk developer House House made headlines not just by winning awards, but by using the opportunity onstage to say “Free Palestine” and call for a boycott of Xbox and Game Pass. […]
+> Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was "substantial doubt" it could continue. At the time, the Harley-Davidson spin-off raised concerns about "recurring operating losses" and "negative cash flows," and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire […]
 
 ---
 
-## 30. [The Odyssey 4K Blu-ray is supposed to look that way](https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice)
+## 30. [Amazon’s newest Kindles just received their first big discount](https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom Hardy said behind Bane's mask in […]
+> Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of storage, and an aluminum case is on sale for […]
 
 ---

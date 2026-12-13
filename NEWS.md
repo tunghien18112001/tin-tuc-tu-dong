@@ -1,6 +1,6 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 12/12/2026 21:31 (gio Viet Nam)
+> Cap nhat lan cuoi: 13/12/2026 19:59 (gio Viet Nam)
 
 > Tong so bai: 30
 
@@ -96,7 +96,79 @@
 
 ---
 
-## 11. [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
+## 11. [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-12 22:10
+
+> Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.
+
+---
+
+## 12. [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-12 20:50
+
+> The news is ostensibly unrelated to accusations about Mercor's business in China.
+
+---
+
+## 13. [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-12 20:00
+
+> Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
+
+---
+
+## 14. [Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-12 18:06
+
+> Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.
+
+---
+
+## 15. [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-12 18:00
+
+> Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.
+
+---
+
+## 16. [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-12 17:27
+
+> OpenAI reportedly missed most of its revenue targets in November.
+
+---
+
+## 17. [The best apps for tracking your reading and discovering new books](https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-12 16:35
+
+> There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.
+
+---
+
+## 18. [Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game](https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-12 16:12
+
+> Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.
+
+---
+
+## 19. [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-12 00:11
@@ -105,7 +177,7 @@
 
 ---
 
-## 12. [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
+## 20. [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-11 20:57
@@ -114,79 +186,61 @@
 
 ---
 
-## 13. [Anthropic co-founder Tom Brown is giving kids a piece of the AI boom](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/)
+## 21. [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-11 18:35
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.
-
----
-
-## 14. [Threads gets its own version of Instagram’s ‘Close Friends’](https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-11 17:45
-
-> Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.
+> Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]
 
 ---
 
-## 15. [SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
+## 22. [I tested a bunch of Switch 2 screen protectors, and these are the best](https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-11 16:10
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.
-
----
-
-## 16. [Sex, drugs, and security clearances: The trouble with nationalizing AI](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-11 16:05
-
-> U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.
+> A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]
 
 ---
 
-## 17. [Jensen Huang had another bad day in Congress](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
+## 23. [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-11 15:59
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> "I don't know if it's criminal activity or just incredible negligence," Rep. Pat Fallon told reporters. "It's just nothing good."
-
----
-
-## 18. [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-11 07:41
-
-> Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.
+> OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]
 
 ---
 
-## 19. [Ex-special forces founders raise $24.5M to bring military tactics to disasters](https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/)
+## 24. [Ledger tells Taproot users to move funds](https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-11 06:13
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.
-
----
-
-## 20. [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-11 00:55
-
-> Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.
+> Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]
 
 ---
 
-## 21. [Teenage Engineering’s KO-Amp is almost a knockout](https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review)
+## 25. [Boys Noize on his tech obsessions and investing in yourself](https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where […]
+
+---
+
+## 26. [Why the SpaceX-Tesla merger fell apart](https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]
+
+---
+
+## 27. [Teenage Engineering’s KO-Amp is almost a knockout](https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -195,7 +249,7 @@
 
 ---
 
-## 22. [Time to get back into Fortnite](https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer)
+## 28. [Time to get back into Fortnite](https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -204,7 +258,7 @@
 
 ---
 
-## 23. [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)
+## 29. [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -213,65 +267,11 @@
 
 ---
 
-## 24. [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
+## 30. [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
 > Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]
-
----
-
-## 25. [The best microSD Express card for the Switch 2 is the cheapest one you can find](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase […]
-
----
-
-## 26. [Matic is making a robot with arms](https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline "A helping hand." An accompanying image reveals the robot is about the size of a […]
-
----
-
-## 27. [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]
-
----
-
-## 28. [Resident Evil Requiem is half off for the first time for a few more hours](https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the […]
-
----
-
-## 29. [Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy](https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was "substantial doubt" it could continue. At the time, the Harley-Davidson spin-off raised concerns about "recurring operating losses" and "negative cash flows," and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire […]
-
----
-
-## 30. [Amazon’s newest Kindles just received their first big discount](https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of storage, and an aluminum case is on sale for […]
 
 ---

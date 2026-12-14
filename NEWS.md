@@ -1,12 +1,39 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 13/12/2026 19:59 (gio Viet Nam)
+> Cap nhat lan cuoi: 14/12/2026 20:39 (gio Viet Nam)
 
 > Tong so bai: 30
 
 ---
 
-## 1. [Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)
+## 1. [Meta resolves outage after Instagram, Facebook and WhatsApp go down](https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-14 12:53
+
+> A Meta spokesperson says it resolved the issues "as quickly as possible" and apologised to users.
+
+---
+
+## 2. [Anthropic boss says 'we don't know how' AI models work](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-14 04:45
+
+> "It's a little bit more like growing a plant than it is like designing a bridge," Amodei told the BBC's US news partner CBS.
+
+---
+
+## 3. [Should India's bank customers be worried about their money?](https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-13 23:34
+
+> Global attacks are fuelling customer fears, even as lenders strengthen safeguards.
+
+---
+
+## 4. [Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-12 11:14
@@ -15,7 +42,7 @@
 
 ---
 
-## 2. [Jensen Huang was unsure if he had security clearance. How is that possible?](https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss)
+## 5. [Jensen Huang was unsure if he had security clearance. How is that possible?](https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-11 21:49
@@ -24,7 +51,7 @@
 
 ---
 
-## 3. [Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
+## 6. [Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-11 20:56
@@ -33,7 +60,7 @@
 
 ---
 
-## 4. [Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems](https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss)
+## 7. [Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems](https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-11 16:21
@@ -42,7 +69,7 @@
 
 ---
 
-## 5. [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss)
+## 8. [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-11 16:02
@@ -51,7 +78,7 @@
 
 ---
 
-## 6. [Oil price falls to lowest since August on US-Iran war peace hopes](https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss)
+## 9. [Oil price falls to lowest since August on US-Iran war peace hopes](https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-11 13:53
@@ -60,7 +87,7 @@
 
 ---
 
-## 7. [Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales](https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss)
+## 10. [Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales](https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-11 11:15
@@ -69,34 +96,70 @@
 
 ---
 
-## 8. [Who is Time Person of The Year Dario Amodei?](https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss)
+## 11. [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
 
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-11 04:44
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-13 21:51
 
-> It comes as advances made by AI are triggering increased concerns about the technology.
-
----
-
-## 9. [Why packaging is becoming collectable](https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-11 00:02
-
-> Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.
+> Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.
 
 ---
 
-## 10. [AI firms want Australia to change copyright laws - artists are crying foul](https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss)
+## 12. [The best apps to make new friends right now](https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/)
 
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-10 19:28
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-13 20:00
 
-> Artists fear the changes could weaken copyright laws, turning the country into "a kind of pariah".
+> We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.
 
 ---
 
-## 11. [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
+## 13. [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-13 19:33
+
+> Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
+
+---
+
+## 14. [The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-13 18:46
+
+> A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.
+
+---
+
+## 15. [TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off](https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-13 17:05
+
+> Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+
+---
+
+## 16. [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-13 16:00
+
+> These videos echo Viking-inspired imagery that lingers around far-right political movements.
+
+---
+
+## 17. [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-13 15:00
+
+> Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.
+
+---
+
+## 18. [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-12 22:10
@@ -105,7 +168,7 @@
 
 ---
 
-## 12. [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+## 19. [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-12 20:50
@@ -114,7 +177,7 @@
 
 ---
 
-## 13. [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
+## 20. [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-12 20:00
@@ -123,155 +186,92 @@
 
 ---
 
-## 14. [Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/)
+## 21. [The best games of 2026](https://www.theverge.com/entertainment/1048609/best-games-2026)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-12 18:06
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.
-
----
-
-## 15. [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-12 18:00
-
-> Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.
+> Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent […]
 
 ---
 
-## 16. [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
+## 22. [Xbox lifts bans triggered by profane GTA VI achievement](https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-12 17:27
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> OpenAI reportedly missed most of its revenue targets in November.
-
----
-
-## 17. [The best apps for tracking your reading and discovering new books](https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-12 16:35
-
-> There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.
+> Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The "Tits Ass Drug Money" award for completing the main missions in chapter two of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. […]
 
 ---
 
-## 18. [Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game](https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/)
+## 23. [Justice made more music for GTA VI than the rest of their albums combined](https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-12 16:12
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.
-
----
-
-## 19. [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-12 00:11
-
-> Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.
+> Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]
 
 ---
 
-## 20. [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
+## 24. [Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays](https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-11 20:57
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?
+> If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]
 
 ---
 
-## 21. [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
+## 25. [My favorite albums of 2026](https://www.theverge.com/entertainment/1055235/best-albums-of-2026)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely […]
+
+---
+
+## 26. [Sega wants players to vote on what franchise to bring back in 2027](https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]
+
+---
+
+## 27. [Boox’s Picco takes the tiny e-reader crown](https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android for simplified software that focuses on reading instead of trying to replicate everything a phone […]
+
+---
+
+## 28. [Why I’m returning the hottest cameras of the year](https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room with my DJI Osmo Pocket 3, since […]
+
+---
+
+## 29. [Dune vs. Avengers is a fight for the soul of blockbuster movies](https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Barbenheimer was a special moment for […]
+
+---
+
+## 30. [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
 > Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]
-
----
-
-## 22. [I tested a bunch of Switch 2 screen protectors, and these are the best](https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]
-
----
-
-## 23. [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]
-
----
-
-## 24. [Ledger tells Taproot users to move funds](https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]
-
----
-
-## 25. [Boys Noize on his tech obsessions and investing in yourself](https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where […]
-
----
-
-## 26. [Why the SpaceX-Tesla merger fell apart](https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]
-
----
-
-## 27. [Teenage Engineering’s KO-Amp is almost a knockout](https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the […]
-
----
-
-## 28. [Time to get back into Fortnite](https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks Communicator, testing the […]
-
----
-
-## 29. [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]
-
----
-
-## 30. [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]
 
 ---

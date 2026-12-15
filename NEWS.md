@@ -1,12 +1,66 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 14/12/2026 20:39 (gio Viet Nam)
+> Cap nhat lan cuoi: 16/12/2026 02:17 (gio Viet Nam)
 
 > Tong so bai: 30
 
 ---
 
-## 1. [Meta resolves outage after Instagram, Facebook and WhatsApp go down](https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss)
+## 1. [Point at which humans can no longer keep pace with AI has begun, Anthropic says](https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-15 18:02
+
+> Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.
+
+---
+
+## 2. [Tesla's self-driving system approved for whole of EU](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-15 14:06
+
+> Tesla says the approval is a "positive step towards UK release" of the technology, but campaigners have raised safety concerns.
+
+---
+
+## 3. [Dangerous AI incident could be weeks away, warns PM](https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-15 13:21
+
+> Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.
+
+---
+
+## 4. [Karan Johar on ending 'Koffee', single parenting and AI](https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-15 10:00
+
+> The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.
+
+---
+
+## 5. [Will the Nvidia scandal help rival chip makers?](https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-15 00:03
+
+> With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?
+
+---
+
+## 6. [UK must build more data centres to support AI, says ex-PM Blair](https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-14 15:57
+
+> Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.
+
+---
+
+## 7. [Meta resolves outage after Instagram, Facebook and WhatsApp go down](https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-14 12:53
@@ -15,7 +69,7 @@
 
 ---
 
-## 2. [Anthropic boss says 'we don't know how' AI models work](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss)
+## 8. [Anthropic boss says 'we don't know how' AI models work](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-14 04:45
@@ -24,7 +78,7 @@
 
 ---
 
-## 3. [Should India's bank customers be worried about their money?](https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss)
+## 9. [Should India's bank customers be worried about their money?](https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-13 23:34
@@ -33,7 +87,7 @@
 
 ---
 
-## 4. [Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)
+## 10. [Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-12 11:14
@@ -42,236 +96,182 @@
 
 ---
 
-## 5. [Jensen Huang was unsure if he had security clearance. How is that possible?](https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-11 21:49
-
-> The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.
-
----
-
-## 6. [Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-11 20:56
-
-> The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.
-
----
-
-## 7. [Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems](https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-11 16:21
-
-> Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.
-
----
-
-## 8. [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-11 16:02
-
-> Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.
-
----
-
-## 9. [Oil price falls to lowest since August on US-Iran war peace hopes](https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-11 13:53
-
-> Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.
-
----
-
-## 10. [Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales](https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-11 11:15
-
-> Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.
-
----
-
-## 11. [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
+## 11. [Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog](https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-13 21:51
+- **Thoi gian dang:** 2026-12-15 18:55
 
-> Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.
+> The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.
 
 ---
 
-## 12. [The best apps to make new friends right now](https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/)
+## 12. [As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund](https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-13 20:00
+- **Thoi gian dang:** 2026-12-15 18:44
 
-> We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.
+> The fund will value Stripe at $159 billion.
 
 ---
 
-## 13. [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
+## 13. [Tesla gets green light to sell its assisted driving software across the EU](https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-13 19:33
+- **Thoi gian dang:** 2026-12-15 17:25
 
-> Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
+> The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.
 
 ---
 
-## 14. [The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/)
+## 14. [GM’s CEO succession plans are being shaped by AI, autonomy, and robotics](https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-13 18:46
+- **Thoi gian dang:** 2026-12-15 16:50
 
-> A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.
+> Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.
 
 ---
 
-## 15. [TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off](https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/)
+## 15. [Apple expands the App Store’s business model by letting devs offer group subscriptions](https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-13 17:05
+- **Thoi gian dang:** 2026-12-15 16:07
 
-> Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+> Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.
 
 ---
 
-## 16. [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
+## 16. [Nvidia reportedly pauses AI chip shipments to China](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-13 16:00
+- **Thoi gian dang:** 2026-12-15 15:11
 
-> These videos echo Viking-inspired imagery that lingers around far-right political movements.
+> Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.
 
 ---
 
-## 17. [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)
+## 17. [Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays](https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-13 15:00
+- **Thoi gian dang:** 2026-12-15 15:02
 
-> Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.
+> The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.
 
 ---
 
-## 18. [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
+## 18. [MetLife confirms data breach after November cyberattack](https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-12 22:10
+- **Thoi gian dang:** 2026-12-15 14:28
 
-> Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.
+> The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.
 
 ---
 
-## 19. [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+## 19. [Freebuff raises $15M as it bets ads can pay for free AI tools](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-12 20:50
+- **Thoi gian dang:** 2026-12-15 14:00
 
-> The news is ostensibly unrelated to accusations about Mercor's business in China.
+> The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.
 
 ---
 
-## 20. [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
+## 20. [UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-12 20:00
+- **Thoi gian dang:** 2026-12-15 12:41
 
-> Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
+> CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.
 
 ---
 
-## 21. [The best games of 2026](https://www.theverge.com/entertainment/1048609/best-games-2026)
+## 21. [Bluesky gets an edit button](https://www.theverge.com/tech/1056900/bluesky-post-edit-button)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent […]
+> Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images […]
 
 ---
 
-## 22. [Xbox lifts bans triggered by profane GTA VI achievement](https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban)
+## 22. [Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low](https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The "Tits Ass Drug Money" award for completing the main missions in chapter two of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. […]
+> If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless earbuds normally retail for $169.99, and the price has only dropped this […]
 
 ---
 
-## 23. [Justice made more music for GTA VI than the rest of their albums combined](https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview)
+## 23. [Of course the Avengers sat down with Kai Cenat](https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]
+> As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has led […]
 
 ---
 
-## 24. [Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays](https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026)
+## 24. [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]
+> Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]
 
 ---
 
-## 25. [My favorite albums of 2026](https://www.theverge.com/entertainment/1055235/best-albums-of-2026)
+## 25. [Muse AI now has a Windows app](https://www.theverge.com/games/1056824/meta-muse-windows-app)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely […]
+> Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]
 
 ---
 
-## 26. [Sega wants players to vote on what franchise to bring back in 2027](https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027)
+## 26. [Google’s Lyria 4 lays out a song’s structure before generating it](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]
+> Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including "sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics." The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing […]
 
 ---
 
-## 27. [Boox’s Picco takes the tiny e-reader crown](https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on)
+## 27. [Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now](https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android for simplified software that focuses on reading instead of trying to replicate everything a phone […]
+> Thanks to Woot’s ongoing Super Awesome Holiday Gaming Sale, you can now save on a number of excellent items, including Nintendo’s Switch 2 Pro Controller. That brings the price down to $82.99 with a 90-day warranty, which is $7 off its usual tag and one of the lowest prices we’ve seen for a non-refurbished edition […]
 
 ---
 
-## 28. [Why I’m returning the hottest cameras of the year](https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins)
+## 28. [I tried Apple’s new indoor security camera](https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room with my DJI Osmo Pocket 3, since […]
+> I've had Apple's new Home Collection smart home devices in my hands for under 24 hours, and so far I've been impressed with how easy setup has been. Thanks to a new NFC pairing process, I didn't even need to power on the new cameras, door lock, and thermostat to start pairing directly to Apple […]
 
 ---
 
-## 29. [Dune vs. Avengers is a fight for the soul of blockbuster movies](https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend)
+## 29. [Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Barbenheimer was a special moment for […]
+> The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]
 
 ---
 
-## 30. [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
+## 30. [Former Microsoft exec Joe Belfiore is back with a new AI app](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]
+> There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]
 
 ---

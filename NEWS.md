@@ -1,21 +1,48 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 18/12/2026 11:56 (gio Viet Nam)
+> Cap nhat lan cuoi: 19/12/2026 11:48 (gio Viet Nam)
 
 > Tong so bai: 30
 
 ---
 
-## 1. [Anthropic unveils hundreds of potential biological AI discoveries](https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss)
+## 1. [007 will return - James Bond game sequel revealed to be in the works](https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-18 03:17
+- **Thoi gian dang:** 2026-12-18 18:08
+
+> The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".
+
+---
+
+## 2. [We have never seen this many cyber-attacks. This is why they're happening](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-18 16:25
+
+> There has been an explosion in hacking in the last two months, hitting services and big brands alike.
+
+---
+
+## 3. [Meta loses legal challenge against Ofcom's Online Safety Act fines](https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-18 15:20
+
+> Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".
+
+---
+
+## 4. [Anthropic unveils hundreds of potential biological AI discoveries](https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-18 07:06
 
 > The tech giant is offering scientists up to $100m in grants to investigate its findings.
 
 ---
 
-## 2. [Crypto thefts soar past $9bn to new high, researchers say](https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss)
+## 5. [Crypto thefts soar past $9bn to new high, researchers say](https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-18 02:13
@@ -24,16 +51,7 @@
 
 ---
 
-## 3. ['Chaos phase of cyber security is here' - how one AI tool is supercharging hacking](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-18 00:32
-
-> There has been an explosion in hacking in the last two months, hitting services and big brands alike.
-
----
-
-## 4. [Amazon versus Walmart – the race for faster delivery](https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss)
+## 6. [Amazon versus Walmart – the race for faster delivery](https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-18 00:02
@@ -42,7 +60,7 @@
 
 ---
 
-## 5. [Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss)
+## 7. [Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-17 23:22
@@ -51,7 +69,7 @@
 
 ---
 
-## 6. [TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
+## 8. [TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-17 14:03
@@ -60,7 +78,7 @@
 
 ---
 
-## 7. [England's esports team crowned champions of Europe](https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss)
+## 9. [England's esports team crowned champions of Europe](https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-17 13:05
@@ -69,7 +87,7 @@
 
 ---
 
-## 8. [A company has been hacked and my data has been stolen - what should I do?](https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss)
+## 10. [A company has been hacked and my data has been stolen - what should I do?](https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-17 10:07
@@ -78,200 +96,182 @@
 
 ---
 
-## 9. [Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks](https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss)
+## 11. [Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)
 
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-17 03:28
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-19 02:45
 
-> Microsoft President Brad Smith told the BBC that the tech industry is "struggling with cyber-attacks".
-
----
-
-## 10. [The key questions US Commerce Secretary Lutnick could face over Nvidia scandal](https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-17 02:23
-
-> Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.
+> A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.
 
 ---
 
-## 11. [Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
+## 12. [What Colossal didn’t say about its dire wolves](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-19 01:10
+
+> The dire wolf story is coming apart.
+
+---
+
+## 13. [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-18 23:43
+
+> Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.
+
+---
+
+## 14. [Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates](https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-18 22:30
+
+> In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.
+
+---
+
+## 15. [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-18 22:19
+
+> The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.
+
+---
+
+## 16. [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-18 20:48
+
+> Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.
+
+---
+
+## 17. [TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt](https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-18 19:29
+
+> In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.
+
+---
+
+## 18. [AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’](https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-18 17:04
+
+> The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.
+
+---
+
+## 19. [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-18 16:00
+
+> This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.
+
+---
+
+## 20. [Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-18 01:32
 
-> After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.
+> After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.
 
 ---
 
-## 12. [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-18 01:02
-
-> Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.
-
----
-
-## 13. [Tesla Cybercab crash in Texas comes amid robotaxi expansion](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-17 22:55
-
-> The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.
-
----
-
-## 14. [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-17 22:16
-
-> The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.
-
----
-
-## 15. [VW spinoff Scout Motors will build an off-road Audi for the US market](https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-17 21:03
-
-> The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.
-
----
-
-## 16. [Mercor acknowledges customers paused projects after security incident](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-17 20:58
-
-> The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.
-
----
-
-## 17. [Lutnick stands by embattled Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-17 20:52
-
-> "You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.
-
----
-
-## 18. [Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-17 19:55
-
-> Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.
-
----
-
-## 19. [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-17 19:30
-
-> Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]
-
----
-
-## 20. [Google Finance lands on iPhone with a dedicated iOS app](https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-17 19:01
-
-> The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.
-
----
-
-## 21. [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)
+## 21. [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]
+> Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]
 
 ---
 
-## 22. [NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries](https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon)
+## 22. [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate "last mile deliveries" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]
+> OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]
 
 ---
 
-## 23. [Dreame drops out of CES 2027 amid signs of financial trouble](https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble)
+## 23. [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]
+> Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these "reverse acquihires" saying that the deals still need to be reported […]
 
 ---
 
-## 24. [Netflix will stream the World Cup in 2030 and 2034](https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034)
+## 24. [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]
+> Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]
 
 ---
 
-## 25. [Googlebooks are getting a new Apps Lab for running Linux apps](https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab)
+## 25. [Amazon’s latest streaming sticks are over 50 percent off right now](https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab […]
+> If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. […]
 
 ---
 
-## 26. [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing)
+## 26. [007 First Light is getting a sequel](https://www.theverge.com/entertainment/1059072/007-first-light-sequel)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with "LFG" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]
+> Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or […]
 
 ---
 
-## 27. [I’ve tested many Switch 2 controllers, and these are the best](https://www.theverge.com/tech/791574/best-switch-2-controllers)
+## 27. [The Snap Specs are a disaster](https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling […]
+> In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. […]
 
 ---
 
-## 28. [Hoto’s electric PixelDrive screwdriver is matching its lowest price to date](https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale)
+## 28. [The first live-action Zelda movie footage is coming next week](https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where it normally […]
+> Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream "will feature footage from the film, giving a first look at the […]
 
 ---
 
-## 29. [The latest MacBook Air is now as cheap as it was on Black Friday](https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale)
+## 29. [Leaked specs reveal a better processor and battery life for the Google Pixel 11a](https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]
+> An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]
 
 ---
 
-## 30. [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)
+## 30. [Silksong’s first expansion feels like a grand pirate adventure](https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]
+> Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green […]
 
 ---

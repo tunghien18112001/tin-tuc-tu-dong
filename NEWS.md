@@ -1,12 +1,30 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 19/12/2026 11:48 (gio Viet Nam)
+> Cap nhat lan cuoi: 20/12/2026 11:38 (gio Viet Nam)
 
 > Tong so bai: 30
 
 ---
 
-## 1. [007 will return - James Bond game sequel revealed to be in the works](https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss)
+## 1. [I asked an AI bot to make my phone calls. Here's what happened](https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-20 00:40
+
+> AI bots are making phone calls on behalf of humans in their millions - but there's a warning.
+
+---
+
+## 2. [His stunning exam results sparked suspicions of AI cheating - then he was found dead](https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-19 23:05
+
+> Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.
+
+---
+
+## 3. [007 will return - James Bond game sequel revealed to be in the works](https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-18 18:08
@@ -15,7 +33,7 @@
 
 ---
 
-## 2. [We have never seen this many cyber-attacks. This is why they're happening](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
+## 4. [We have never seen this many cyber-attacks. This is why they're happening](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-18 16:25
@@ -24,7 +42,7 @@
 
 ---
 
-## 3. [Meta loses legal challenge against Ofcom's Online Safety Act fines](https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss)
+## 5. [Meta loses legal challenge against Ofcom's Online Safety Act fines](https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-18 15:20
@@ -33,7 +51,7 @@
 
 ---
 
-## 4. [Anthropic unveils hundreds of potential biological AI discoveries](https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss)
+## 6. [Anthropic unveils hundreds of potential biological AI discoveries](https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-18 07:06
@@ -42,7 +60,7 @@
 
 ---
 
-## 5. [Crypto thefts soar past $9bn to new high, researchers say](https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss)
+## 7. [Crypto thefts soar past $9bn to new high, researchers say](https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-18 02:13
@@ -51,7 +69,7 @@
 
 ---
 
-## 6. [Amazon versus Walmart – the race for faster delivery](https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss)
+## 8. [Amazon versus Walmart – the race for faster delivery](https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-18 00:02
@@ -60,7 +78,7 @@
 
 ---
 
-## 7. [Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss)
+## 9. [Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-17 23:22
@@ -69,7 +87,7 @@
 
 ---
 
-## 8. [TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
+## 10. [TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-17 14:03
@@ -78,25 +96,52 @@
 
 ---
 
-## 9. [England's esports team crowned champions of Europe](https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss)
+## 11. [Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban](https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/)
 
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-17 13:05
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-19 21:26
 
-> It is the first individual title in six years for Donovan "Tekkz" Hunt, one of the biggest names in gaming.
-
----
-
-## 10. [A company has been hacked and my data has been stolen - what should I do?](https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-17 10:07
-
-> As more firms fall victim to data breaches, here's what you can do to protect yourself.
+> NYC passed a separate ban on December 12.
 
 ---
 
-## 11. [Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)
+## 12. [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-19 20:43
+
+> An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”
+
+---
+
+## 13. [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-19 20:05
+
+> Anthropic said, "We expect this approach to be unpopular."
+
+---
+
+## 14. [The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free](https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-19 18:00
+
+> For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.
+
+---
+
+## 15. [The best gadgets to make traveling easier this holiday season](https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-19 17:23
+
+> Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.
+
+---
+
+## 16. [Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-19 02:45
@@ -105,7 +150,7 @@
 
 ---
 
-## 12. [What Colossal didn’t say about its dire wolves](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/)
+## 17. [What Colossal didn’t say about its dire wolves](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-19 01:10
@@ -114,7 +159,7 @@
 
 ---
 
-## 13. [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+## 18. [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-18 23:43
@@ -123,7 +168,7 @@
 
 ---
 
-## 14. [Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates](https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/)
+## 19. [Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates](https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-18 22:30
@@ -132,7 +177,7 @@
 
 ---
 
-## 15. [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
+## 20. [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-18 22:19
@@ -141,52 +186,61 @@
 
 ---
 
-## 16. [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+## 21. [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-18 20:48
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.
-
----
-
-## 17. [TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt](https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-18 19:29
-
-> In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.
+> With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]
 
 ---
 
-## 18. [AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’](https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/)
+## 22. [The Verge’s 2026 holiday gift guide for kids](https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-18 17:04
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.
-
----
-
-## 19. [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-18 16:00
-
-> This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.
+> Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]
 
 ---
 
-## 20. [Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
+## 23. [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-18 01:32
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.
+> Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]
 
 ---
 
-## 21. [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)
+## 24. [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]
+
+---
+
+## 25. [It sure looks like LG tried to cheat on TV benchmarks earlier this year](https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]
+
+---
+
+## 26. [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]
+
+---
+
+## 27. [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -195,7 +249,7 @@
 
 ---
 
-## 22. [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
+## 28. [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -204,7 +258,7 @@
 
 ---
 
-## 23. [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
+## 29. [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -213,65 +267,11 @@
 
 ---
 
-## 24. [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle)
+## 30. [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
 > Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]
-
----
-
-## 25. [Amazon’s latest streaming sticks are over 50 percent off right now](https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. […]
-
----
-
-## 26. [007 First Light is getting a sequel](https://www.theverge.com/entertainment/1059072/007-first-light-sequel)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or […]
-
----
-
-## 27. [The Snap Specs are a disaster](https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. […]
-
----
-
-## 28. [The first live-action Zelda movie footage is coming next week](https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream "will feature footage from the film, giving a first look at the […]
-
----
-
-## 29. [Leaked specs reveal a better processor and battery life for the Google Pixel 11a](https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]
-
----
-
-## 30. [Silksong’s first expansion feels like a grand pirate adventure](https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green […]
 
 ---

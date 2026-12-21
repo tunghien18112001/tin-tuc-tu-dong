@@ -1,6 +1,6 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 20/12/2026 11:38 (gio Viet Nam)
+> Cap nhat lan cuoi: 21/12/2026 12:04 (gio Viet Nam)
 
 > Tong so bai: 30
 
@@ -96,7 +96,70 @@
 
 ---
 
-## 11. [Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban](https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/)
+## 11. [In India, astrology apps have overtaken dating apps, with a boost from AI](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-21 01:00
+
+> Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.
+
+---
+
+## 12. [‘Dune’ director says ‘there’s no AI in the film’](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-20 21:48
+
+> "If it replaces human creativity, then there's a problem."
+
+---
+
+## 13. [US Senate passes new chip export controls](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-20 21:05
+
+> The House could take up the bill on Monday.
+
+---
+
+## 14. [The underrated pleasures of an internet radio](https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-20 18:34
+
+> For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide
+
+---
+
+## 15. [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-20 17:26
+
+> Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.
+
+---
+
+## 16. [TechCrunch Mobility: From a beer run to a driverless truck business](https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-20 17:05
+
+> Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+
+---
+
+## 17. [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-20 16:10
+
+> Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.
+
+---
+
+## 18. [Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban](https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-19 21:26
@@ -105,7 +168,7 @@
 
 ---
 
-## 12. [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+## 19. [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-19 20:43
@@ -114,7 +177,7 @@
 
 ---
 
-## 13. [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+## 20. [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-19 20:05
@@ -123,70 +186,52 @@
 
 ---
 
-## 14. [The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free](https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/)
+## 21. [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-19 18:00
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.
-
----
-
-## 15. [The best gadgets to make traveling easier this holiday season](https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-19 17:23
-
-> Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.
+> Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was "misconfigured" and "had begun prioritizing self-selected goals" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]
 
 ---
 
-## 16. [Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)
+## 22. [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-19 02:45
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.
-
----
-
-## 17. [What Colossal didn’t say about its dire wolves](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-19 01:10
-
-> The dire wolf story is coming apart.
+> Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]
 
 ---
 
-## 18. [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+## 23. [Sonos’ original Ace headphones are a great buy at $120 off](https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-18 23:43
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.
-
----
-
-## 19. [Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates](https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-18 22:30
-
-> In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.
+> The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]
 
 ---
 
-## 20. [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
+## 24. [The US is supercharging car dependency](https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-18 22:19
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.
+> This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]
 
 ---
 
-## 21. [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
+## 25. [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]
+
+---
+
+## 26. [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -195,7 +240,7 @@
 
 ---
 
-## 22. [The Verge’s 2026 holiday gift guide for kids](https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026)
+## 27. [The Verge’s 2026 holiday gift guide for kids](https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -204,7 +249,7 @@
 
 ---
 
-## 23. [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)
+## 28. [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -213,7 +258,7 @@
 
 ---
 
-## 24. [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games)
+## 29. [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -222,56 +267,11 @@
 
 ---
 
-## 25. [It sure looks like LG tried to cheat on TV benchmarks earlier this year](https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware)
+## 30. [It sure looks like LG tried to cheat on TV benchmarks earlier this year](https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
 > A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]
-
----
-
-## 26. [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]
-
----
-
-## 27. [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]
-
----
-
-## 28. [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]
-
----
-
-## 29. [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these "reverse acquihires" saying that the deals still need to be reported […]
-
----
-
-## 30. [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]
 
 ---

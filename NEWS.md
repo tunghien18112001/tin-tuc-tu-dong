@@ -1,12 +1,48 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 21/12/2026 12:04 (gio Viet Nam)
+> Cap nhat lan cuoi: 22/12/2026 13:23 (gio Viet Nam)
 
 > Tong so bai: 30
 
 ---
 
-## 1. [I asked an AI bot to make my phone calls. Here's what happened](https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss)
+## 1. [US passes bill to ban prediction market bets on death and war](https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-22 02:55
+
+> Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.
+
+---
+
+## 2. [OpenAI shuts down AI model after it created virtual world for 'wedding'](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-21 22:46
+
+> The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
+
+---
+
+## 3. [Microsoft boss calls out 'ever-increasing tax' created by new AI models](https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-21 20:46
+
+> Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.
+
+---
+
+## 4. [China vows measures against US laws to restrict AI chip exports](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-21 15:54
+
+> It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
+
+---
+
+## 5. [I asked an AI bot to make my phone calls. Here's what happened](https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-20 00:40
@@ -15,7 +51,7 @@
 
 ---
 
-## 2. [His stunning exam results sparked suspicions of AI cheating - then he was found dead](https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss)
+## 6. [His stunning exam results sparked suspicions of AI cheating - then he was found dead](https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-19 23:05
@@ -24,7 +60,7 @@
 
 ---
 
-## 3. [007 will return - James Bond game sequel revealed to be in the works](https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss)
+## 7. [007 will return - James Bond game sequel revealed to be in the works](https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-18 18:08
@@ -33,7 +69,7 @@
 
 ---
 
-## 4. [We have never seen this many cyber-attacks. This is why they're happening](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
+## 8. [We have never seen this many cyber-attacks. This is why they're happening](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-18 16:25
@@ -42,7 +78,7 @@
 
 ---
 
-## 5. [Meta loses legal challenge against Ofcom's Online Safety Act fines](https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss)
+## 9. [Meta loses legal challenge against Ofcom's Online Safety Act fines](https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-18 15:20
@@ -51,7 +87,7 @@
 
 ---
 
-## 6. [Anthropic unveils hundreds of potential biological AI discoveries](https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss)
+## 10. [Anthropic unveils hundreds of potential biological AI discoveries](https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-18 07:06
@@ -60,218 +96,182 @@
 
 ---
 
-## 7. [Crypto thefts soar past $9bn to new high, researchers say](https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-18 02:13
-
-> A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.
-
----
-
-## 8. [Amazon versus Walmart – the race for faster delivery](https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-18 00:02
-
-> The two retail giants are investing billions of dollars in speeding up delivery. Who will win?
-
----
-
-## 9. [Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-17 23:22
-
-> The US commerce secretary said senators were citing "fake news" while one Republican told him: "You're hurting your country."
-
----
-
-## 10. [TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-17 14:03
-
-> The social media platform said it strongly disagreed with the decision and would be appealing.
-
----
-
-## 11. [In India, astrology apps have overtaken dating apps, with a boost from AI](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/)
+## 11. [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-21 01:00
+- **Thoi gian dang:** 2026-12-21 21:55
 
-> Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.
+> In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.
 
 ---
 
-## 12. [‘Dune’ director says ‘there’s no AI in the film’](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
+## 12. [This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory](https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-20 21:48
+- **Thoi gian dang:** 2026-12-21 21:46
 
-> "If it replaces human creativity, then there's a problem."
+> Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.
 
 ---
 
-## 13. [US Senate passes new chip export controls](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
+## 13. [Less diligence, smaller stakes — how VC has changed in the last decade](https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-20 21:05
+- **Thoi gian dang:** 2026-12-21 21:41
 
-> The House could take up the bill on Monday.
+> VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.
 
 ---
 
-## 14. [The underrated pleasures of an internet radio](https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/)
+## 14. [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-20 18:34
+- **Thoi gian dang:** 2026-12-21 21:35
 
-> For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide
+> Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.
 
 ---
 
-## 15. [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
+## 15. [Slate Auto starts production of its low-cost analog EV pickup truck](https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-20 17:26
+- **Thoi gian dang:** 2026-12-21 21:31
 
-> Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.
+> Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.
 
 ---
 
-## 16. [TechCrunch Mobility: From a beer run to a driverless truck business](https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/)
+## 16. [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-20 17:05
+- **Thoi gian dang:** 2026-12-21 20:14
 
-> Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+> The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.
 
 ---
 
-## 17. [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
+## 17. [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-20 16:10
+- **Thoi gian dang:** 2026-12-21 19:30
 
-> Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.
+> Pricing will remain the same for both models.
 
 ---
 
-## 18. [Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban](https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/)
+## 18. [Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-19 21:26
+- **Thoi gian dang:** 2026-12-21 18:13
 
-> NYC passed a separate ban on December 12.
+> Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.
 
 ---
 
-## 19. [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+## 19. [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-19 20:43
+- **Thoi gian dang:** 2026-12-21 18:05
 
-> An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”
+> OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.
 
 ---
 
-## 20. [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+## 20. [Proton takes on Google Translate with a privacy-focused translation service](https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/)
 
 - **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-19 20:05
+- **Thoi gian dang:** 2026-12-21 17:42
 
-> Anthropic said, "We expect this approach to be unpopular."
+> The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.
 
 ---
 
-## 21. [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)
+## 21. [Nvidia scandal propels Congress to crack down on chip exports](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was "misconfigured" and "had begun prioritizing self-selected goals" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]
+> Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]
 
 ---
 
-## 22. [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
+## 22. [Congress approves warrantless surveillance — but swears change is coming](https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]
+> After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]
 
 ---
 
-## 23. [Sonos’ original Ace headphones are a great buy at $120 off](https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale)
+## 23. [Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards](https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]
+> With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]
 
 ---
 
-## 24. [The US is supercharging car dependency](https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit)
+## 24. [The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored](https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]
+> After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including […]
 
 ---
 
-## 25. [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)
+## 25. [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]
+> On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as "smarter models for everyday coding and professional work." But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]
 
 ---
 
-## 26. [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
+## 26. [The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas](https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]
+> With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when […]
 
 ---
 
-## 27. [The Verge’s 2026 holiday gift guide for kids](https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026)
+## 27. [Coinbase customers’ identity verification data was exposed in a data breach](https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]
+> Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]
 
 ---
 
-## 28. [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)
+## 28. [More Xbox Elite 3 controller leaks reveal customizable faceplates](https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]
+> New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by "verified sources unauthorized to share Microsoft's plans" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates […]
 
 ---
 
-## 29. [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games)
+## 29. [The AirPods Max 2 are still down to their lowest price](https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]
+> It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling […]
 
 ---
 
-## 30. [It sure looks like LG tried to cheat on TV benchmarks earlier this year](https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware)
+## 30. [Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]
+> This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]
 
 ---

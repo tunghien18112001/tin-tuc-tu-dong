@@ -1,12 +1,39 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 23/12/2026 12:42 (gio Viet Nam)
+> Cap nhat lan cuoi: 24/12/2026 12:45 (gio Viet Nam)
 
 > Tong so bai: 30
 
 ---
 
-## 1. [Why TV prices are beating inflation](https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss)
+## 1. [Musk's SpaceX says it restricted Starlink in Ukraine over drone use](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-23 23:54
+
+> In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+
+---
+
+## 2. [Anthropic's internal AI agents could cheat safety controls, report says](https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-23 12:36
+
+> Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.
+
+---
+
+## 3. [Why new US chip controls will be all but impossible to enforce](https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-23 09:57
+
+> Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.
+
+---
+
+## 4. [Why TV prices are beating inflation](https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-23 00:01
@@ -15,7 +42,7 @@
 
 ---
 
-## 2. [Major Xbox outage resolved after gamers were unable to log in and play games](https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss)
+## 5. [Major Xbox outage resolved after gamers were unable to log in and play games](https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-22 17:21
@@ -24,7 +51,7 @@
 
 ---
 
-## 3. [FTC sues Roblox and its CEO for 'empty promises' over child safety claims](https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss)
+## 6. [FTC sues Roblox and its CEO for 'empty promises' over child safety claims](https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-22 11:56
@@ -33,7 +60,7 @@
 
 ---
 
-## 4. [US passes bill to ban prediction market bets on death and war](https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss)
+## 7. [US passes bill to ban prediction market bets on death and war](https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-22 02:55
@@ -42,7 +69,7 @@
 
 ---
 
-## 5. [OpenAI shuts down AI model after it created virtual world for 'wedding'](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss)
+## 8. [OpenAI shuts down AI model after it created virtual world for 'wedding'](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-21 22:46
@@ -51,7 +78,7 @@
 
 ---
 
-## 6. [Microsoft boss calls out 'ever-increasing tax' created by new AI models](https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss)
+## 9. [Microsoft boss calls out 'ever-increasing tax' created by new AI models](https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-21 20:46
@@ -60,7 +87,7 @@
 
 ---
 
-## 7. [China vows measures against US laws to restrict AI chip exports](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss)
+## 10. [China vows measures against US laws to restrict AI chip exports](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-21 15:54
@@ -69,34 +96,61 @@
 
 ---
 
-## 8. [I asked an AI bot to make my phone calls. Here's what happened](https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss)
+## 11. [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
 
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-20 00:40
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-23 22:19
 
-> AI bots are making phone calls on behalf of humans in their millions - but there's a warning.
-
----
-
-## 9. [His stunning exam results sparked suspicions of AI cheating - then he was found dead](https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-19 23:05
-
-> Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.
+> "Models are now smarter than people in some important ways," Altman wrote in a post on X.
 
 ---
 
-## 10. [007 will return - James Bond game sequel revealed to be in the works](https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss)
+## 12. [Tesla delivers its first Cybercab to a private customer](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)
 
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-18 18:08
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-23 19:27
 
-> The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".
+> The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.
 
 ---
 
-## 11. [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
+## 13. [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-23 18:51
+
+> Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
+
+---
+
+## 14. [Palo Alto Networks to acquire Terra Security to tackle AI security threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-23 18:12
+
+> Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.
+
+---
+
+## 15. [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-23 16:43
+
+> AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.
+
+---
+
+## 16. [Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side](https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-23 14:24
+
+> The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.
+
+---
+
+## 17. [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-22 21:13
@@ -105,7 +159,7 @@
 
 ---
 
-## 12. [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
+## 18. [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-22 20:43
@@ -114,7 +168,7 @@
 
 ---
 
-## 13. [SpaceX recovered Starship and its booster together for the first time](https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/)
+## 19. [SpaceX recovered Starship and its booster together for the first time](https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-22 20:30
@@ -123,7 +177,7 @@
 
 ---
 
-## 14. [Uber and WeRide expand self-driving vehicle partnership to London](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)
+## 20. [Uber and WeRide expand self-driving vehicle partnership to London](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-22 17:21
@@ -132,146 +186,92 @@
 
 ---
 
-## 15. [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-22 16:41
-
-> Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.
-
----
-
-## 16. [FTC sues Roblox for allegedly deceiving parents about child safety](https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-22 16:36
-
-> The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.
-
----
-
-## 17. [Have your Muse talk to my Muse, and we’ll get something on the calendar](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-22 15:45
-
-> Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.
-
----
-
-## 18. [Are we in the middle of the next crypto war?](https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-22 15:00
-
-> Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.
-
----
-
-## 19. [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-22 13:33
-
-> Meta’s Muse faces an antitrust challenge in India just days after its debut.
-
----
-
-## 20. [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-21 21:55
-
-> In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.
-
----
-
-## 21. [Grammarly settles lawsuit from authors over its AI ‘expert review’ feature](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement)
+## 21. [SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’](https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its "Expert Review" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]
+> Without providing answers about whether it was Elon Musk, who tweeted that "Truth is the first casualty in war," or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]
 
 ---
 
-## 22. [Mathematicians challenge OpenAI to show its receipts](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize)
+## 22. [Tesla delivers first steering-wheel-less Cybercab to private buyer](https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - "show your work," a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]
+> A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously […]
 
 ---
 
-## 23. [Xbox service is ‘back to normal’ after this morning’s outage](https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues)
+## 23. [The Kobo Libra Colour is a great Kindle alternative that’s $30 off today](https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Xbox Live experienced a "major" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. "We're aware some players may be having trouble with signing in to […]
+> Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), […]
 
 ---
 
-## 24. [Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026](https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale)
+## 24. [Samsung’s new stove will watch your pot so it doesn’t boil over](https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year […]
+> Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the "next era of TV" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil over […]
 
 ---
 
-## 25. [Amazon is now knocking more than 80 percent off select streaming services](https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale)
+## 25. [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many available for just $1.99 a month for two […]
+> Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]
 
 ---
 
-## 26. [FTC sues Roblox for allegedly misleading parents about child safety](https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit)
+## 26. [2026, shipped](https://www.theverge.com/verge-product-updates/1060629/2026-shipped)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, […]
+> I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The Verge in October […]
 
 ---
 
-## 27. [Cheap stuff that doesn’t suck, take 4](https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers)
+## 27. [Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off](https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time […]
+> Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time low of $39.99 ($20 off) at Walmart. The […]
 
 ---
 
-## 28. [Hyrule comes to life in the first Legend of Zelda movie trailer](https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer)
+## 28. [Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the […]
+> On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as "conservative" safeguards […]
 
 ---
 
-## 29. [Google admits AI search is making ‘far fewer people’ visit websites](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)
+## 29. [Werwulf is Robert Eggers’ nastiest nightmare yet](https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that "far fewer people" are clicking through to the sources […]
+> Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend terror with obsessive attention to period detail. For […]
 
 ---
 
-## 30. [The Arc browser is dead. It’s also everywhere](https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy)
+## 30. [Friend’s AI pendant is now $999 per month](https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
-> There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]
+> AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a "much more premium experience," according […]
 
 ---

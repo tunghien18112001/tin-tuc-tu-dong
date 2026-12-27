@@ -1,6 +1,6 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 26/12/2026 12:31 (gio Viet Nam)
+> Cap nhat lan cuoi: 27/12/2026 12:20 (gio Viet Nam)
 
 > Tong so bai: 30
 
@@ -96,7 +96,52 @@
 
 ---
 
-## 11. [A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)
+## 11. [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-26 21:30
+
+> vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.
+
+---
+
+## 12. [It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-26 20:56
+
+> There’s been a sharp downturn in the financial prospects for most influencers.
+
+---
+
+## 13. [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-26 18:25
+
+> While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
+
+---
+
+## 14. [The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-26 16:00
+
+> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.
+
+---
+
+## 15. [The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-26 15:00
+
+> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.
+
+---
+
+## 16. [A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-25 23:45
@@ -105,7 +150,7 @@
 
 ---
 
-## 12. [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
+## 17. [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-25 23:25
@@ -114,7 +159,7 @@
 
 ---
 
-## 13. [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
+## 18. [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-24 22:32
@@ -123,7 +168,7 @@
 
 ---
 
-## 14. [Maven Pet tracks your dog’s vitals so you can chew them over with AI](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)
+## 19. [Maven Pet tracks your dog’s vitals so you can chew them over with AI](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-24 16:38
@@ -132,7 +177,7 @@
 
 ---
 
-## 15. [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
+## 20. [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-24 16:01
@@ -141,52 +186,25 @@
 
 ---
 
-## 16. [Roblox to pay $75M to settle Texas child safety lawsuit](https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/)
+## 21. [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-24 15:40
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.
-
----
-
-## 17. [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-24 15:00
-
-> Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.
+> The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]
 
 ---
 
-## 18. [Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
+## 22. [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-24 13:45
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.
-
----
-
-## 19. [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-23 22:19
-
-> "Models are now smarter than people in some important ways," Altman wrote in a post on X.
+> Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped "Neue Klasse" EV alongside the 2027 Mercedes-Benz GLC […]
 
 ---
 
-## 20. [Tesla delivers its first Cybercab to a private customer](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-23 19:27
-
-> The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.
-
----
-
-## 21. [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)
+## 23. [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -195,7 +213,7 @@
 
 ---
 
-## 22. [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
+## 24. [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -204,7 +222,7 @@
 
 ---
 
-## 23. [Volkswagen is the canary in China’s automotive coal mine](https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning)
+## 25. [Volkswagen is the canary in China’s automotive coal mine](https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -213,7 +231,7 @@
 
 ---
 
-## 24. [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update)
+## 26. [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -222,7 +240,7 @@
 
 ---
 
-## 25. [Aqara’s feature-rich smart thermostat is 25 percent off for today only](https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale)
+## 27. [Aqara’s feature-rich smart thermostat is 25 percent off for today only](https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -231,7 +249,7 @@
 
 ---
 
-## 26. [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
+## 28. [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -240,7 +258,7 @@
 
 ---
 
-## 27. [Here are 25 thoughtful digital gifts you can still pick up before Christmas](https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026)
+## 29. [Here are 25 thoughtful digital gifts you can still pick up before Christmas](https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -249,29 +267,11 @@
 
 ---
 
-## 28. [Meta ordered to stop selling smart glasses in the Netherlands](https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands)
+## 30. [Meta ordered to stop selling smart glasses in the Netherlands](https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
 > A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]
-
----
-
-## 29. [The night sky is not your server farm](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]
-
----
-
-## 30. [The FCC is retroactively banning ‘DJI white-label’ products](https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls "DJI white-label entities," including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall […]
 
 ---

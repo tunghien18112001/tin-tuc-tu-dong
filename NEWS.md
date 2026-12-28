@@ -1,12 +1,30 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 27/12/2026 12:20 (gio Viet Nam)
+> Cap nhat lan cuoi: 28/12/2026 12:51 (gio Viet Nam)
 
 > Tong so bai: 30
 
 ---
 
-## 1. [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss)
+## 1. [Singapore becomes first country to charge Megaspeed in Nvidia chip scandal](https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-28 03:37
+
+> The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.
+
+---
+
+## 2. [Indian courts have more than 50 million pending cases - can AI help?](https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss)
+
+- **Nguon:** BBC News
+- **Thoi gian dang:** 2026-12-28 00:20
+
+> Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?
+
+---
+
+## 3. [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-26 00:15
@@ -15,7 +33,7 @@
 
 ---
 
-## 2. [China warns of global economic chaos over US chip law](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss)
+## 4. [China warns of global economic chaos over US chip law](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-25 14:01
@@ -24,7 +42,7 @@
 
 ---
 
-## 3. [Sale of Meta smart glasses banned in Netherlands](https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss)
+## 5. [Sale of Meta smart glasses banned in Netherlands](https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-24 16:40
@@ -33,7 +51,7 @@
 
 ---
 
-## 4. [Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss)
+## 6. [Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-24 12:52
@@ -42,7 +60,7 @@
 
 ---
 
-## 5. [Anthropic's internal AI agents could cheat safety controls, report says](https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss)
+## 7. [Anthropic's internal AI agents could cheat safety controls, report says](https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-23 12:36
@@ -51,7 +69,7 @@
 
 ---
 
-## 6. [Why new US chip controls will be all but impossible to enforce](https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss)
+## 8. [Why new US chip controls will be all but impossible to enforce](https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-23 09:57
@@ -60,7 +78,7 @@
 
 ---
 
-## 7. [Why TV prices are beating inflation](https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss)
+## 9. [Why TV prices are beating inflation](https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-23 00:01
@@ -69,7 +87,7 @@
 
 ---
 
-## 8. [Major Xbox outage resolved after gamers were unable to log in and play games](https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss)
+## 10. [Major Xbox outage resolved after gamers were unable to log in and play games](https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-22 17:21
@@ -78,25 +96,79 @@
 
 ---
 
-## 9. [FTC sues Roblox and its CEO for 'empty promises' over child safety claims](https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss)
+## 11. [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
 
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-22 11:56
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-27 22:15
 
-> The US federal agency is accusing the gaming platform of prioritising revenue over child safety.
-
----
-
-## 10. [US passes bill to ban prediction market bets on death and war](https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss)
-
-- **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-22 02:55
-
-> Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.
+> A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
 
 ---
 
-## 11. [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
+## 12. [Tired of doomscrolling? Try these apps instead](https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-27 22:00
+
+> It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.
+
+---
+
+## 13. [Elizabeth Holmes has a new legal team](https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-27 20:46
+
+> Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.
+
+---
+
+## 14. [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-27 19:32
+
+> It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.
+
+---
+
+## 15. [Vodafone says cyberattack affected ‘limited information about some customers’](https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-27 17:18
+
+> Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers."
+
+---
+
+## 16. [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-27 17:00
+
+> Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.
+
+---
+
+## 17. [The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-27 16:00
+
+> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.
+
+---
+
+## 18. [The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-27 15:00
+
+> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.
+
+---
+
+## 19. [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-26 21:30
@@ -105,7 +177,7 @@
 
 ---
 
-## 12. [It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)
+## 20. [It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-26 20:56
@@ -114,79 +186,25 @@
 
 ---
 
-## 13. [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
+## 21. [The latest Yoto Mini is my kid’s favorite (and only) gadget](https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-26 18:25
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
-
----
-
-## 14. [The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-26 16:00
-
-> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.
+> The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]
 
 ---
 
-## 15. [The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/)
+## 22. [How China’s EVs became an existential threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-26 15:00
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.
-
----
-
-## 16. [A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-25 23:45
-
-> 57 new unicorns were born out of Europe in 2026 — more than one a week.
+> Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]
 
 ---
 
-## 17. [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-25 23:25
-
-> Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.
-
----
-
-## 18. [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-24 22:32
-
-> These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.
-
----
-
-## 19. [Maven Pet tracks your dog’s vitals so you can chew them over with AI](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-24 16:38
-
-> Maven Pet turns your pet's collar into a Fitbit with a chatbot.
-
----
-
-## 20. [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-24 16:01
-
-> The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.
-
----
-
-## 21. [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)
+## 23. [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -195,7 +213,7 @@
 
 ---
 
-## 22. [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
+## 24. [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -204,7 +222,7 @@
 
 ---
 
-## 23. [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)
+## 25. [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -213,7 +231,7 @@
 
 ---
 
-## 24. [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
+## 26. [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -222,7 +240,7 @@
 
 ---
 
-## 25. [Volkswagen is the canary in China’s automotive coal mine](https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning)
+## 27. [Volkswagen is the canary in China’s automotive coal mine](https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -231,7 +249,7 @@
 
 ---
 
-## 26. [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update)
+## 28. [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -240,7 +258,7 @@
 
 ---
 
-## 27. [Aqara’s feature-rich smart thermostat is 25 percent off for today only](https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale)
+## 29. [Aqara’s feature-rich smart thermostat is 25 percent off for today only](https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -249,29 +267,11 @@
 
 ---
 
-## 28. [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
+## 30. [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
 > An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that "we're benefitting from their content without sharing the benefits($$)." A variety of Meta employees are quoted across the filing, which was […]
-
----
-
-## 29. [Here are 25 thoughtful digital gifts you can still pick up before Christmas](https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone […]
-
----
-
-## 30. [Meta ordered to stop selling smart glasses in the Netherlands](https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]
 
 ---

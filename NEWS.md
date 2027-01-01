@@ -1,6 +1,6 @@
 # BAN TIN TUC TU DONG
 
-> Cap nhat lan cuoi: 31/12/2026 12:55 (gio Viet Nam)
+> Cap nhat lan cuoi: 01/01/2027 13:21 (gio Viet Nam)
 
 > Tong so bai: 30
 
@@ -9,13 +9,13 @@
 ## 1. [Trump signs legislation to ban Chinese cars from US market](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
-- **Thoi gian dang:** 2026-12-31 05:26
+- **Thoi gian dang:** 2026-12-31 07:20
 
 > The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
 
 ---
 
-## 2. [Australian supermarket giant Woolworths says cyber-attack cost it $647m](https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss)
+## 2. [Woolworths says cyber-attack cost the Australian supermarket giant $647m](https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss)
 
 - **Nguon:** BBC News
 - **Thoi gian dang:** 2026-12-31 01:52
@@ -96,7 +96,61 @@
 
 ---
 
-## 11. [Is Kalshi stacked against the little guy?](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/)
+## 11. [The government squeezes in one more startup stake before 2027](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2027-01-01 00:27
+
+> The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.
+
+---
+
+## 12. [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-31 19:27
+
+> AI may be coming up with ideas of its own now, including a strange new kind of math.
+
+---
+
+## 13. [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-31 18:30
+
+> From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.
+
+---
+
+## 14. [Elizabeth Holmes heads into 2027 still fighting her conviction](https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-31 18:13
+
+> Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.
+
+---
+
+## 15. [The next wave of fusion power startups promises to do it cheaper and faster](https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-31 16:10
+
+> AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.
+
+---
+
+## 16. [Nearly 190 new unicorns were minted in 2026 — here they are](https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/)
+
+- **Nguon:** TechCrunch
+- **Thoi gian dang:** 2026-12-31 16:00
+
+> In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.
+
+---
+
+## 17. [Is Kalshi stacked against the little guy?](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-30 18:49
@@ -105,7 +159,7 @@
 
 ---
 
-## 12. [The worst hacks, breaches, and cyberattacks of 2026](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
+## 18. [The worst hacks, breaches, and cyberattacks of 2026](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-30 17:05
@@ -114,7 +168,7 @@
 
 ---
 
-## 13. [Geothermal promises to start reshaping the grid in 2027](https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/)
+## 19. [Geothermal promises to start reshaping the grid in 2027](https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-30 16:45
@@ -123,7 +177,7 @@
 
 ---
 
-## 14. [Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare](https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/)
+## 20. [Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare](https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/)
 
 - **Nguon:** TechCrunch
 - **Thoi gian dang:** 2026-12-30 15:43
@@ -132,61 +186,43 @@
 
 ---
 
-## 15. [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/)
+## 21. [What made California storms bad enough to postpone the Rose Parade](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-30 15:27
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away.
-
----
-
-## 16. [The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-30 15:00
-
-> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.
+> California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting "extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California," officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]
 
 ---
 
-## 17. [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
+## 22. [2026: a year in art on The Verge](https://www.theverge.com/tech/1063368/art-2026-best)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-30 00:02
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> If you think anything is private anymore, ask Alexandr Wang how his day is going.
-
----
-
-## 18. [We dug, we pestered, we published: our favorite scoops of 2026](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-29 23:23
-
-> Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.
+> 2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone […]
 
 ---
 
-## 19. [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
+## 23. [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids)
 
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-29 20:15
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
 
-> XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
-
----
-
-## 20. [SpaceX made Future Ventures’ investors a lot of money. Now they want more.](https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/)
-
-- **Nguon:** TechCrunch
-- **Thoi gian dang:** 2026-12-29 19:44
-
-> Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.
+> At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]
 
 ---
 
-## 21. [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay)
+## 24. [Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas](https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas)
+
+- **Nguon:** The Verge
+- **Thoi gian dang:** Chua ro
+
+> At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand […]
+
+---
+
+## 25. [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -195,7 +231,7 @@
 
 ---
 
-## 22. [Trump signs ban on prediction market gambling involving war and death](https://www.theverge.com/news/1063637/death-bets-prediction-market-law)
+## 26. [Trump signs ban on prediction market gambling involving war and death](https://www.theverge.com/news/1063637/death-bets-prediction-market-law)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -204,7 +240,7 @@
 
 ---
 
-## 23. [Snapchat will add a 90-minute time limit for teens as part of child safety settlement](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement)
+## 27. [Snapchat will add a 90-minute time limit for teens as part of child safety settlement](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -213,7 +249,7 @@
 
 ---
 
-## 24. [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)
+## 28. [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -222,7 +258,7 @@
 
 ---
 
-## 25. [SwitchBot’s new AI Art Frame made me rethink color E Ink](https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on)
+## 29. [SwitchBot’s new AI Art Frame made me rethink color E Ink](https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
@@ -231,47 +267,11 @@
 
 ---
 
-## 26. [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing)
+## 30. [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing)
 
 - **Nguon:** The Verge
 - **Thoi gian dang:** Chua ro
 
 > Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]
-
----
-
-## 27. [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> 2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]
-
----
-
-## 28. [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]
-
----
-
-## 29. [Trump’s strikes on Cuba put key energy shipping routes at risk](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]
-
----
-
-## 30. [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)
-
-- **Nguon:** The Verge
-- **Thoi gian dang:** Chua ro
-
-> Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, "We're such retards. Humans are so […]
 
 ---
